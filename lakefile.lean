@@ -15,3 +15,6 @@ require atlas from "vendor/atlas-ramanujan-4.33"
 
 @[default_target]
 lean_lib RamanujanSupply
+
+-- Explicit integrated root build target for CP000001.
+lean_lib RamanujanSpine

@@ -11,10 +11,12 @@ python3 migration/verify_vendor.py
 lake update
 python3 migration/check_dependencies.py --check-checkouts
 lake build RamanujanSupply
+lake build RamanujanSpine
 lake env lean audit/EndpointChecks.lean
 lake env lean audit/AtlasTypeContracts.lean
 lake env lean audit/MathlibTypeContracts.lean
 lake env lean audit/GL1CompatibilitySmoke.lean
+lake env lean audit/SpineRootAudit.lean
 ```
 
 The source materializer is optional for reconstructing or comparing against the original upstream bytes, not needed in the normal build lane. Use the static verifier before dependency resolution and before finalization. Preserve the exact resolved downstream manifest, build diagnostics, type and transitive axiom reports, source-tree and binary hashes. No local Lean/Lake execution, no local kernel audits, no GitHub compilation. The work lane is not a final receipt.
@@ -35,3 +37,7 @@ python3 migration/prepare_work_request.py --commit "$(git rev-parse HEAD)" --out
 ```
 
 This uses git archive, verifies the static source/dependency lock and writes a request directory. It does not POST, push to RH-Spine, dispatch a workflow, or compile. Do not stage into the live relay checkout or push the request until compilation has been explicitly authorized. The inspected gateway does not run this project's Python preflight and runs lake update itself; obtain its actual resolved manifest and validate revisions independently before accepting the result for migration evidence. Current live gateway health and authorization are unverified. The remote service and main branch are unchanged.
+
+## CP000001 composed Spine
+
+The new `RamanujanSpine` library is the explicit integrated root target. The handoff requests both builds and the integrated root audit. A successful import-only build is insufficient. No compile submission occurs during neutral continuation. The source is conditional and does not discharge the genuine NSE-family or symmetric-power existence obligations.

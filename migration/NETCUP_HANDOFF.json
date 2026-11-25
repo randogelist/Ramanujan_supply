@@ -19,13 +19,15 @@
   "expected_toolchain": "leanprover/lean4:v4.33.0",
   "expected_mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
   "build_targets": [
-    "RamanujanSupply"
+    "RamanujanSupply",
+    "RamanujanSpine"
   ],
   "audit_files": [
     "audit/EndpointChecks.lean",
     "audit/AtlasTypeContracts.lean",
     "audit/MathlibTypeContracts.lean",
-    "audit/GL1CompatibilitySmoke.lean"
+    "audit/GL1CompatibilitySmoke.lean",
+    "audit/SpineRootAudit.lean"
   ],
   "run_mathlib_cache_get": true,
   "timeout_seconds": 10800,
@@ -34,5 +36,7 @@
     "No live authenticated relay or work-pass receipt verified.",
     "Inspected gateway unconditionally runs lake update and does not invoke the project's Python preflight before build; check actual manifest and dependency state separately. A service PASS alone cannot certify this migration."
   ],
-  "authorization": "STAGING_ONLY; do not submit or push to relay on go on"
+  "authorization": "STAGING_ONLY; do not submit or push to relay on go on",
+  "checkpoint": "CP000001",
+  "root_declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS"
 }

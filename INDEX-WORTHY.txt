@@ -61,7 +61,16 @@ RAMANUJAN SUPPLY INDEX
 [USER-CHECKPOINT]
   CP000001: Spine compiled
   status: NOT_REACHED
-  root: NOT_REGISTERED
+  root: RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS
   evidence required: source-matched Netcup 4.33.0 composed root build
   explicit hypotheses permitted; endpoint-only build insufficient
   file: CHECKPOINT.json
+
+[SPINE_0001]
+  role: conditional migration integration candidate
+  nodes: A0 -> A1 -> A2 -> A3
+  bridges: BR000101, BR000102, BR000103 (SOURCE_CANDIDATE)
+  build: RamanujanSpine
+  audit: audit/SpineRootAudit.lean
+  open arithmetic input: CompatiblePowerLiftSupply F
+  compiled: FALSE

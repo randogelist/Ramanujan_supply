@@ -2,7 +2,7 @@
   "schema": "governed-evidence-v1",
   "project_id": "RAMANUJAN_SUPPLY_0001",
   "evidence_status": "NONE",
-  "source_candidates": 2,
+  "source_candidates": 3,
   "netcup_work_passes": 0,
   "trigger_ready": 0,
   "netcup_final_passes": 0,
@@ -27,7 +27,8 @@
     "All ten Mathlib declaration names found in exact 4.33 source. No evidence promotion.",
     "Pinned upstream source, license and NOTICE byte hashes matched; isolated provider materialized in Git; source lock prepared. This is static source preparation, not kernel evidence.",
     "Compared all ten registered native Mathlib declaration headers across the exact 4.33 and 4.36 sources; headers match. Prepared anonymous type/definition contracts for 18 registered declarations; no Lean elaboration or kernel audit.",
-    "Recovered existing persistent Netcup relay source; staged-compatible root Lake configuration and static downstream manifest candidate prepared. All ten package pins checked against expected dependency data. No Lake resolution, relay submission, build or audit."
+    "Recovered existing persistent Netcup relay source; staged-compatible root Lake configuration and static downstream manifest candidate prepared. All ten package pins checked against expected dependency data. No Lake resolution, relay submission, build or audit.",
+    "Prepared actual conditional numerical composition Spine_0001 with three exact adjacent source candidates and integrated root; no Lean build, audit or proof evidence. Open A0 hypothesis remains explicit."
   ],
   "static_interface_comparison": {
     "native_headers_compared": 10,
@@ -41,5 +42,11 @@
     "manifest": "STATIC_CANDIDATE_NOT_LAKE_VALIDATED",
     "package_pin_matches": 10,
     "live_transport": "UNVERIFIED"
+  },
+  "spine_candidate": {
+    "spine": "Spine_0001",
+    "root": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+    "status": "SOURCE_CANDIDATE",
+    "compiled": false
   }
 }

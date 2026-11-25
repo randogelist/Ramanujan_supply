@@ -1,5 +1,39 @@
 {
   "schema": "governed-bridges-v1",
   "project_id": "RAMANUJAN_SUPPLY_0001",
-  "bridges": []
+  "bridges": [
+    {
+      "id": "BR000101",
+      "spine": "Spine_0001",
+      "source": "A0",
+      "destination": "A1",
+      "declaration": "RamanujanSpine.Spine_0001.POWER_LIFTS_IMP_EXPONENT_BOUNDS",
+      "signature": "CompatiblePowerLiftSupply F → UnboundedExponentBounds F",
+      "status": "SOURCE_CANDIDATE",
+      "additional_unresolved_premises": [],
+      "reason": "norm_pow, Real.rpow_mul_natCast and Real.rpow_le_rpow_left_iff"
+    },
+    {
+      "id": "BR000102",
+      "spine": "Spine_0001",
+      "source": "A1",
+      "destination": "A2",
+      "declaration": "RamanujanSpine.Spine_0001.EXPONENT_BOUNDS_IMP_RAMANUJAN",
+      "signature": "UnboundedExponentBounds F → GeneralizedRamanujanFor F",
+      "status": "SOURCE_CANDIDATE",
+      "additional_unresolved_premises": [],
+      "reason": "Nonnegative exponent; Archimedean exists_nat_gt and div_lt_iff₀ contradict any positive exponent."
+    },
+    {
+      "id": "BR000103",
+      "spine": "Spine_0001",
+      "source": "A2",
+      "destination": "A3",
+      "declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_IMP_ZERO_EXPONENT",
+      "signature": "GeneralizedRamanujanFor F → ramanujanExponentOf F = 0",
+      "status": "SOURCE_CANDIDATE",
+      "additional_unresolved_premises": [],
+      "reason": "Exact imported Atlas ramanujanExponentOf_eq_zero_iff (reverse direction)."
+    }
+  ]
 }

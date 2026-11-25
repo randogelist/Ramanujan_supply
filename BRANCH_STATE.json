@@ -36,6 +36,13 @@
     "id": "CP000001",
     "label": "Spine compiled",
     "status": "NOT_REACHED",
-    "file": "CHECKPOINT.json"
+    "file": "CHECKPOINT.json",
+    "root": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+    "root_module": "RamanujanSpine.Spine_0001.Root"
+  },
+  "integration_candidate": {
+    "spine": "Spine_0001",
+    "scope": "Migration integration test of composed canonical numerical endpoint; no new research branch",
+    "status": "SOURCE_CANDIDATE"
   }
 }

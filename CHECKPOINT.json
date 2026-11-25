@@ -7,9 +7,9 @@
   "toolchain": "leanprover/lean4:v4.33.0",
   "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
   "execution_host": "AUTHORIZED_NETCUP_ONLY",
-  "root_spine_id": null,
-  "root_module": null,
-  "root_declaration": null,
+  "root_spine_id": "Spine_0001",
+  "root_module": "RamanujanSpine.Spine_0001.Root",
+  "root_declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
   "condition": {
     "description": "Successful source-matched external compilation of the actual composed Ramanujan proof spine, with explicit unresolved mathematical hypotheses permitted at this assembly checkpoint.",
     "requires": [
@@ -33,10 +33,13 @@
     "Unmatched or unknown evidence"
   ],
   "blockers": [
-    "No active spine or composed root registered",
-    "No authenticated Netcup work-pass evidence"
+    "Composed root is prepared only; no authenticated source-matched Netcup work-pass evidence",
+    "Actual resolved dependency revisions and theorem-level type/axiom results are pending"
   ],
   "authorization": "Checkpoint registration only; no compile or branch-creation authorization inferred.",
   "goal_change": false,
-  "checkpoint_reached": false
+  "checkpoint_reached": false,
+  "root_type": "∀ {ι : Type u} (F : LocalExponentFamily ι), CompatiblePowerLiftSupply F → GeneralizedRamanujanFor F ∧ ramanujanExponentOf F = 0",
+  "root_build_target": "RamanujanSpine",
+  "root_audit": "audit/SpineRootAudit.lean"
 }

@@ -1,11 +1,20 @@
 {
   "schema": "governed-spine-v1",
   "project_id": "RAMANUJAN_SUPPLY_0001",
-  "active_spine": null,
-  "ordered_nodes": [],
-  "required_bridges": [],
+  "active_spine": "Spine_0001",
+  "ordered_nodes": [
+    "A0",
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "required_bridges": [
+    "BR000101",
+    "BR000102",
+    "BR000103"
+  ],
   "chain_status": "OPEN_CHAIN",
-  "integrated_status": "NOT_STARTED",
+  "integrated_status": "SOURCE_CANDIDATE_NOT_COMPILED",
   "sealed": false,
   "proposed_route": {
     "name": "symmetric-power-temperedness",
@@ -13,5 +22,28 @@
     "first_arithmetic_obstruction": "OBS_FUNCTORIALITY",
     "nse_scope_obstruction": "OBS_FAMILY"
   },
-  "lean_execution": "NONE"
+  "lean_execution": "NONE",
+  "route_name": "symmetric-power-temperedness",
+  "design_status": "CONDITIONAL_MIGRATION_INTEGRATION_CANDIDATE",
+  "root": {
+    "module": "RamanujanSpine.Spine_0001.Root",
+    "declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+    "type": "∀ {ι : Type u} (F : LocalExponentFamily ι), CompatiblePowerLiftSupply F → GeneralizedRamanujanFor F ∧ ramanujanExponentOf F = 0",
+    "build_target": "RamanujanSpine",
+    "audit": "audit/SpineRootAudit.lean",
+    "explicit_hypotheses": [
+      "CompatiblePowerLiftSupply F"
+    ],
+    "netcup_verified": false
+  },
+  "first_blocked_edge": {
+    "source": "GENUINE_NSE_AUTOMORPHIC_FAMILY",
+    "destination": "A0",
+    "obstructions": [
+      "OBS_FAMILY",
+      "OBS_FUNCTORIALITY"
+    ],
+    "meaning": "Genuine indexed data and compatible unbounded power supply not proved."
+  },
+  "status_note": "Integration candidate on the authorized migration adapter for CP000001, not a frozen or dedicated Spine branch."
 }

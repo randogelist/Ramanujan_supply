@@ -7,10 +7,70 @@
       "goal": "Prove the unramified generalized Ramanujan–Petersson condition for the genuine automorphic family required by NSE-B, with the general unitary cuspidal GL_n over Q statement as a sufficient research target."
     }
   ],
-  "spines": [],
-  "nodes": [],
+  "spines": [
+    {
+      "id": "Spine_0001",
+      "branch": "adapter/backwards-migration",
+      "role": "CONDITIONAL_MIGRATION_INTEGRATION_CANDIDATE",
+      "status": "PREPARED",
+      "root": {
+        "module": "RamanujanSpine.Spine_0001.Root",
+        "declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+        "type": "∀ {ι : Type u} (F : LocalExponentFamily ι), CompatiblePowerLiftSupply F → GeneralizedRamanujanFor F ∧ ramanujanExponentOf F = 0",
+        "build_target": "RamanujanSpine",
+        "audit": "audit/SpineRootAudit.lean",
+        "explicit_hypotheses": [
+          "CompatiblePowerLiftSupply F"
+        ],
+        "netcup_verified": false
+      },
+      "registry": "SPINE.json",
+      "sealed": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A0",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE"
+    },
+    {
+      "id": "A1",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE"
+    },
+    {
+      "id": "A2",
+      "spine": "Spine_0001",
+      "status": "IMPORTED_SOURCE_CANDIDATE"
+    },
+    {
+      "id": "A3",
+      "spine": "Spine_0001",
+      "status": "IMPORTED_SOURCE_CANDIDATE"
+    }
+  ],
   "endpoints": [],
-  "bridges": [],
+  "bridges": [
+    {
+      "id": "BR000101",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE",
+      "declaration": "RamanujanSpine.Spine_0001.POWER_LIFTS_IMP_EXPONENT_BOUNDS"
+    },
+    {
+      "id": "BR000102",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE",
+      "declaration": "RamanujanSpine.Spine_0001.EXPONENT_BOUNDS_IMP_RAMANUJAN"
+    },
+    {
+      "id": "BR000103",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE",
+      "declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_IMP_ZERO_EXPONENT"
+    }
+  ],
   "identities": [
     {
       "id": "ID000001",
@@ -259,7 +319,8 @@
       "source_header_comparison": "10_OF_10_MATHLIB_HEADERS_MATCH",
       "type_contract_status": "PREPARED_NOT_COMPILED",
       "type_contract_manifest": "migration/TYPE_CONTRACTS.json",
-      "work_request": "PREPARED_NOT_SUBMITTED"
+      "work_request": "PREPARED_NOT_SUBMITTED",
+      "integration_candidate": "Spine_0001"
     }
   ],
   "binary_artifacts": [],
@@ -296,7 +357,8 @@
       "id": "CP000001",
       "label": "Spine compiled",
       "file": "CHECKPOINT.json",
-      "status": "NOT_REACHED"
+      "status": "NOT_REACHED",
+      "root": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS"
     }
   ]
 }
