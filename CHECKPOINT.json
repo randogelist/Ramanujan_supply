@@ -1,0 +1,42 @@
+{
+  "schema": "ramanujan-project-checkpoint-v1",
+  "id": "CP000001",
+  "label": "Spine compiled",
+  "status": "NOT_REACHED",
+  "scope": "Ramanujan_supply",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "execution_host": "AUTHORIZED_NETCUP_ONLY",
+  "root_spine_id": null,
+  "root_module": null,
+  "root_declaration": null,
+  "condition": {
+    "description": "Successful source-matched external compilation of the actual composed Ramanujan proof spine, with explicit unresolved mathematical hypotheses permitted at this assembly checkpoint.",
+    "requires": [
+      "Registered ordered spine nodes and explicit adjacent bridge signatures",
+      "Exact integrated root module and declaration with recorded type and hypotheses",
+      "Successful Netcup build of that root and its imports using pinned toolchain and actual verified dependency revisions",
+      "Matching work-pass evidence for the exact compiled source commit and root target; no admitted proof placeholders or hidden unresolved premises"
+    ],
+    "does_not_require": [
+      "Discharge of every explicit mathematical hypothesis",
+      "Netcup final pass",
+      "CI publication",
+      "Frozen bridges",
+      "Sealed spine"
+    ]
+  },
+  "insufficient": [
+    "Endpoint imports alone",
+    "Type contract or GL1 smoke test alone",
+    "Prepared source",
+    "Unmatched or unknown evidence"
+  ],
+  "blockers": [
+    "No active spine or composed root registered",
+    "No authenticated Netcup work-pass evidence"
+  ],
+  "authorization": "Checkpoint registration only; no compile or branch-creation authorization inferred.",
+  "goal_change": false,
+  "checkpoint_reached": false
+}

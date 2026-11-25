@@ -31,5 +31,11 @@
       "unresolved_requirement": "Netcup compile and audit numerical provider slice with canonical names."
     }
   ],
-  "provider_pin_file": "WORKFLOW_PROVIDER.json"
+  "provider_pin_file": "WORKFLOW_PROVIDER.json",
+  "checkpoint": {
+    "id": "CP000001",
+    "label": "Spine compiled",
+    "status": "NOT_REACHED",
+    "file": "CHECKPOINT.json"
+  }
 }

@@ -290,5 +290,13 @@
       "atlas_retained_registered": 8
     },
     "netcup_handoff": "migration/NETCUP_HANDOFF.json"
-  }
+  },
+  "checkpoints": [
+    {
+      "id": "CP000001",
+      "label": "Spine compiled",
+      "file": "CHECKPOINT.json",
+      "status": "NOT_REACHED"
+    }
+  ]
 }

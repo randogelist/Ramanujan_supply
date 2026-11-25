@@ -13,6 +13,7 @@ Governed downstream proof project for the arithmetic input to Navier–Stokes Fe
 | Exact provider commit | `911540d4d2909ed1a99291b609a07e242167a61a` |
 | Structural phase | SPINE_CONSTRUCTION |
 | Active Spine | NONE |
+| Checkpoint | Spine compiled — NOT_REACHED |
 | Mode | B_TIER_PREPARATION |
 | Evidence | NONE (4.33 source backport prepared, not compiled) |
 | Netcup work/final passes | 0 / 0 |
@@ -47,3 +48,7 @@ PROJECT_STATE.json, BRANCH_STATE.json, NODES.json, BRIDGES.json, SPINE.json, REG
 - Potential automorphy over CM fields, Annals of Mathematics 197 (2023), Theorem 1.0.2: https://math.uchicago.edu/~fcale/papers/Ramanujan.pdf
 
 These references are research leads, not kernel evidence or proofs for the unidentified NSE family.
+
+## User checkpoint
+
+`CP000001`: Spine compiled. Requires an actual composed Ramanujan spine root, source-matched Netcup Lean 4.33.0 build evidence, pinned dependencies and explicit hypotheses. Endpoint import success or a smoke test alone does not reach this checkpoint. Conditional assembly is acceptable; no final pass, publication or seal is implied. See `CHECKPOINT.json`.

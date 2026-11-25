@@ -57,3 +57,11 @@ RAMANUJAN SUPPLY INDEX
   README.md, GPT.txt, WORKFLOW_PROVIDER.json, PROJECT_STATE.json, BRANCH_STATE.json
   NODES.json, BRIDGES.json, SPINE.json, REGISTRIES.json, EVIDENCE.json, INIT_REPORT.md, AGENTS.md
   no local Lean/Lake/kernel audit; no GitHub Lean compilation
+
+[USER-CHECKPOINT]
+  CP000001: Spine compiled
+  status: NOT_REACHED
+  root: NOT_REGISTERED
+  evidence required: source-matched Netcup 4.33.0 composed root build
+  explicit hypotheses permitted; endpoint-only build insufficient
+  file: CHECKPOINT.json
