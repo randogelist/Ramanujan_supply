@@ -25,6 +25,14 @@
   "notes": [
     "Prepared isolated provider source recipe and GL1 compatibility smoke candidate; no compilation or audit.",
     "All ten Mathlib declaration names found in exact 4.33 source. No evidence promotion.",
-    "Pinned upstream source, license and NOTICE byte hashes matched; isolated provider materialized in Git; source lock prepared. This is static source preparation, not kernel evidence."
-  ]
+    "Pinned upstream source, license and NOTICE byte hashes matched; isolated provider materialized in Git; source lock prepared. This is static source preparation, not kernel evidence.",
+    "Compared all ten registered native Mathlib declaration headers across the exact 4.33 and 4.36 sources; headers match. Prepared anonymous type/definition contracts for 18 registered declarations; no Lean elaboration or kernel audit."
+  ],
+  "static_interface_comparison": {
+    "native_headers_compared": 10,
+    "native_headers_matching": 10,
+    "atlas_registered_source_bodies_retained": 8,
+    "elaborated_types_verified": 0,
+    "status": "STATIC_SOURCE_ONLY"
+  }
 }

@@ -195,5 +195,11 @@
     }
   ],
   "closure_claim": "NONE",
-  "toolchain": "leanprover/lean4:v4.33.0"
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "interface_contract": {
+    "manifest": "migration/TYPE_CONTRACTS.json",
+    "status": "PREPARED_NOT_COMPILED",
+    "native_source_headers_matching": 10,
+    "atlas_retained_registered": 8
+  }
 }

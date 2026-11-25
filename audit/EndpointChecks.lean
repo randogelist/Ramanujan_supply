@@ -34,3 +34,12 @@ import RamanujanSupply
 #print axioms DirichletCharacter.card_eq_totient_of_hasEnoughRootsOfUnity
 #print axioms AddChar.wInner_cWeight_eq_boole
 #print axioms AddChar.card_eq
+
+-- Audit definitions and structure declarations as well as theorem proofs.
+#print axioms MathlibExt.NumberTheory.RamanujanExponent.LocalExponentFamily
+#print axioms MathlibExt.NumberTheory.RamanujanExponent.GeneralizedRamanujanFor
+#print axioms MathlibExt.NumberTheory.RamanujanExponent.ramanujanExponentOf
+#print axioms MathlibExt.NumberTheory.RamanujanExponent.IsAdmissible
+#print axioms MathlibExt.NumberTheory.RamanujanExponent.IsSatakePair
+#print axioms AddChar.complexBasis
+#print axioms AddChar.doubleDualEquiv

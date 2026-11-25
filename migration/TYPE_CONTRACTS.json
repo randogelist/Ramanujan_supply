@@ -1,0 +1,194 @@
+{
+  "schema": "migration-interface-contract-v1",
+  "status": "SOURCE_HEADER_COMPARISON_ONLY",
+  "native_mathlib": {
+    "compared": 10,
+    "matching_headers": 10,
+    "details": [
+      {
+        "identity": "ID000002",
+        "declaration": "DirichletCharacter.unit_norm_eq_one",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "fad2a4b54fc0ddb657a572e87438db83fef6b9cd",
+          "path": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "624525b93fbcdda02dac7628a86e3a71eed86652",
+          "path": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      },
+      {
+        "identity": "ID000002",
+        "declaration": "DirichletCharacter.norm_le_one",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "fad2a4b54fc0ddb657a572e87438db83fef6b9cd",
+          "path": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "624525b93fbcdda02dac7628a86e3a71eed86652",
+          "path": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      },
+      {
+        "identity": "ID000003",
+        "declaration": "Real.rpow_right_inj",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "e0d13faa5551cc25aea762d88ca8a0b2bd6979c5",
+          "path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "4fa7722f332deb748b54c7b0bda553bb1b979ad0",
+          "path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      },
+      {
+        "identity": "ID000003",
+        "declaration": "Real.strictMono_rpow_of_base_gt_one",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "e0d13faa5551cc25aea762d88ca8a0b2bd6979c5",
+          "path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "4fa7722f332deb748b54c7b0bda553bb1b979ad0",
+          "path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      },
+      {
+        "identity": "ID000004",
+        "declaration": "DirichletCharacter.sum_char_inv_mul_char_eq",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "b7f9c31d582181aeea53a378c1c361570ae12cb4",
+          "path": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "18d2f9c69192ed3415716487164744b36d4a4e9f",
+          "path": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      },
+      {
+        "identity": "ID000004",
+        "declaration": "DirichletCharacter.card_eq_totient_of_hasEnoughRootsOfUnity",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "b7f9c31d582181aeea53a378c1c361570ae12cb4",
+          "path": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "18d2f9c69192ed3415716487164744b36d4a4e9f",
+          "path": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      },
+      {
+        "identity": "ID000005",
+        "declaration": "AddChar.wInner_cWeight_eq_boole",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "2144b9ad7d4884cbc6073fd0c6491e833165d121",
+          "path": "Mathlib/Analysis/Fourier/FiniteAbelian/Orthogonality.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "619b123068af91959127d951a3074884064b0a16",
+          "path": "Mathlib/Analysis/Fourier/FiniteAbelian/Orthogonality.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      },
+      {
+        "identity": "ID000006",
+        "declaration": "AddChar.complexBasis",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b",
+          "path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "3918dfeacbc483dc9304f9dc26e147e5568ee427",
+          "path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      },
+      {
+        "identity": "ID000006",
+        "declaration": "AddChar.card_eq",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b",
+          "path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "3918dfeacbc483dc9304f9dc26e147e5568ee427",
+          "path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      },
+      {
+        "identity": "ID000006",
+        "declaration": "AddChar.doubleDualEquiv",
+        "source_436": {
+          "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b",
+          "path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean"
+        },
+        "source_433": {
+          "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+          "blob": "3918dfeacbc483dc9304f9dc26e147e5568ee427",
+          "path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean"
+        },
+        "source_header_comparison": "MATCH",
+        "kernel_type_comparison": "PENDING_NETCUP"
+      }
+    ]
+  },
+  "atlas": {
+    "registered_declarations": [
+      "MathlibExt.NumberTheory.RamanujanExponent.LocalExponentFamily",
+      "MathlibExt.NumberTheory.RamanujanExponent.GeneralizedRamanujanFor",
+      "MathlibExt.NumberTheory.RamanujanExponent.ramanujanExponentOf",
+      "MathlibExt.NumberTheory.RamanujanExponent.ramanujanExponentOf_eq_zero_iff",
+      "MathlibExt.NumberTheory.RamanujanExponent.IsAdmissible",
+      "MathlibExt.NumberTheory.RamanujanExponent.isAdmissible_iff_ramanujanExponentOf_le",
+      "MathlibExt.NumberTheory.RamanujanExponent.IsSatakePair",
+      "MathlibExt.NumberTheory.RamanujanExponent.hecke_norm_le_two_mul_rpow_of_isSatakePair"
+    ],
+    "status": "RETAINED_SOURCE_BODIES",
+    "compiled": false
+  },
+  "contracts": [
+    "audit/AtlasTypeContracts.lean",
+    "audit/MathlibTypeContracts.lean"
+  ],
+  "limitations": [
+    "Matching declaration headers are not proof of elaborated kernel type identity.",
+    "Anonymous examples check requested types and defining equations; they are not a cross-toolchain binary-equivalence proof.",
+    "Both toolchain-specific environments still require matching compilation and transitive axiom evidence."
+  ],
+  "lean_execution": "NONE"
+}

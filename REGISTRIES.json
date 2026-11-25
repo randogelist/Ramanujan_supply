@@ -255,7 +255,10 @@
       "status": "PREPARED",
       "exact_type_and_axiom_equivalence": "PENDING_NETCUP",
       "mathematical_closure": false,
-      "source_lock": "migration/SOURCE_LOCK.json"
+      "source_lock": "migration/SOURCE_LOCK.json",
+      "source_header_comparison": "10_OF_10_MATHLIB_HEADERS_MATCH",
+      "type_contract_status": "PREPARED_NOT_COMPILED",
+      "type_contract_manifest": "migration/TYPE_CONTRACTS.json"
     }
   ],
   "binary_artifacts": [],
@@ -278,6 +281,12 @@
     "expected_dependency_manifest": "imports/EXPECTED_DEPENDENCIES.json",
     "downstream_lake_manifest": "PENDING_NETCUP_RESOLUTION",
     "provider_materialization": "TRACKED_SOURCE_NOT_COMPILED",
-    "source_lock": "migration/SOURCE_LOCK.json"
+    "source_lock": "migration/SOURCE_LOCK.json",
+    "interface_contract": {
+      "manifest": "migration/TYPE_CONTRACTS.json",
+      "status": "PREPARED_NOT_COMPILED",
+      "native_source_headers_matching": 10,
+      "atlas_retained_registered": 8
+    }
   }
 }

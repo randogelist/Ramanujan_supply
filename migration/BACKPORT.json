@@ -33,5 +33,7 @@
   "exact_type_identity_verified": false,
   "netcup_verified": false,
   "lean_execution": "NONE",
-  "retained_slice_sha256": "9cbfcab792337d08ebb121426d3d9c6ba8160d28fe72c6f5b7b1057c2fa081d3"
+  "retained_slice_sha256": "9cbfcab792337d08ebb121426d3d9c6ba8160d28fe72c6f5b7b1057c2fa081d3",
+  "interface_contract": "migration/TYPE_CONTRACTS.json",
+  "native_mathlib_source_headers_matching": 10
 }
