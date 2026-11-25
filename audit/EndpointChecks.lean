@@ -1,4 +1,4 @@
-/-!
+/-
 Prepared audit surface. Run only on authorized persistent Netcup, after resolving exact dependencies.
 Not included in the default target. No audit has been executed.
 -/

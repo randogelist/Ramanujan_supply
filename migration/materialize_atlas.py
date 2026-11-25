@@ -53,7 +53,7 @@ def main():
         if decl not in numerical:
             raise RuntimeError(f"Missing registered declaration: {decl}")
     adapted = (
-        header + "\n\n/-!\n"
+        header + "\n\n/-\n"
         + "Lean 4.33 numerical-only provider backport; declaration bodies retained.\n"
         + f"Upstream: {REPOSITORY}@{COMMIT}; blob {SOURCE_BLOB}.\n"
         + "Finite-place wrapper and Selberg-specific tail intentionally omitted.\n"

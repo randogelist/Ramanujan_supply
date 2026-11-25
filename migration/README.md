@@ -22,3 +22,5 @@ lake env lean audit/GL1CompatibilitySmoke.lean
 Retain the generated provider source, materialization record, resolved manifest, exact source hashes, theorem types and axiom results. On a mismatch stop; no local Lean/Lake or kernel audits, no GitHub Lean compilation. No publication before matching Netcup final pass and receipt verification.
 
 The new GL1 smoke tests the implication from explicit Dirichlet norm compatibility to GeneralizedRamanujanFor. Actual NSE-family realization remains open. The broad Mathlib import is a deliberate first-port choice; optimize only after external work pass.
+
+For finalization, pin the generated provider source and its full file hashes, resolved downstream manifest and clean exact source commit in the Netcup receipt. The work-lane materialization record is not by itself a final receipt. Inspect all exact declaration types and transitive axioms before any identity certification.
