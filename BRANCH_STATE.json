@@ -21,8 +21,8 @@
     {
       "id": "OBS_NETCUP",
       "blocked_edge": "SOURCE_CANDIDATE -> NETCUP_WORK_PASS",
-      "cause": "No authenticated Netcup session, materialized backport provider, resolved manifest, build or audit receipt.",
-      "unresolved_requirement": "Materialize provider, resolve/check dependency pins, compile/audit on Netcup only."
+      "cause": "No authenticated Netcup execution channel, resolved Lake manifest, build or audit receipt. Provider source is now materialized in Git.",
+      "unresolved_requirement": "Use the tracked provider and validate exact dependencies, compile and audit on Netcup only."
     },
     {
       "id": "OBS_ATLAS_BACKPORT",

@@ -1,6 +1,6 @@
 {
   "schema": "canonical-provider-source-backport-v1",
-  "status": "PREPARED_NOT_MATERIALIZED_OR_COMPILED",
+  "status": "MATERIALIZED_SOURCE_CANDIDATE_NOT_COMPILED",
   "branch": "adapter/backwards-migration",
   "base": "832e8032b825cc777c590e8ac02adea71e81626f",
   "workflow_provider_commit": "911540d4d2909ed1a99291b609a07e242167a61a",
@@ -12,12 +12,16 @@
     "license_blob": "010649b7a667d0a6ac6ae9ad56e45102a51a86dd",
     "toolchain": "leanprover/lean4:v4.36.0",
     "earliest_observed_endpoint_commit": "422ac17e04db3fca201500bd144e10682b20a5d0",
-    "earliest_observed_toolchain": "leanprover/lean4:v4.34.1"
+    "earliest_observed_toolchain": "leanprover/lean4:v4.34.1",
+    "notice_blob": "ca1013332f0dc08b69faead4a878f4587954c024"
   },
   "target": {
     "toolchain": "leanprover/lean4:v4.33.0",
     "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
-    "provider_path": "vendor/atlas-ramanujan-4.33"
+    "provider_path": "vendor/atlas-ramanujan-4.33",
+    "source_lock": "migration/SOURCE_LOCK.json",
+    "module_git_blob": "5d5f5aa38d67b8851f4883b5a879ad5d60b3f2b8",
+    "module_sha256": "dc6f5f7770bea0f9a531ce68a2acfd9e8a54971af1062be684d303aa9c50a265"
   },
   "retained": "Contiguous numerical declarations; unchanged declaration bodies.",
   "adaptations": [
@@ -28,5 +32,6 @@
   "canonical_names_preserved": true,
   "exact_type_identity_verified": false,
   "netcup_verified": false,
-  "lean_execution": "NONE"
+  "lean_execution": "NONE",
+  "retained_slice_sha256": "9cbfcab792337d08ebb121426d3d9c6ba8160d28fe72c6f5b7b1057c2fa081d3"
 }

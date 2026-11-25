@@ -1,6 +1,6 @@
 {
   "schema": "canonical-external-endpoint-imports-v1",
-  "status": "BACKPORT_SOURCE_CANDIDATE_NOT_COMPILED",
+  "status": "MATERIALIZED_BACKPORT_SOURCE_NOT_COMPILED",
   "source_module": "RamanujanSupply",
   "groups": [
     {
@@ -46,13 +46,16 @@
       ],
       "scope": "Numerical local-exponent framework; genuine family realization and Ramanujan conclusion not proved.",
       "migration": {
-        "status": "ISOLATED_PROVIDER_RECIPE_PREPARED",
+        "status": "TRACKED_ISOLATED_PROVIDER_SOURCE",
         "upstream_toolchain": "leanprover/lean4:v4.36.0",
         "target_toolchain": "leanprover/lean4:v4.33.0",
         "provider_package_path": "vendor/atlas-ramanujan-4.33",
         "recipe": "migration/materialize_atlas.py",
         "compiled": false,
-        "scope": "Unchanged numerical declaration bodies; finite-place and Selberg tail omitted; no genuine automorphic realization."
+        "scope": "Unchanged numerical declaration bodies; finite-place and Selberg tail omitted; no genuine automorphic realization.",
+        "source_lock": "migration/SOURCE_LOCK.json",
+        "module_git_blob": "5d5f5aa38d67b8851f4883b5a879ad5d60b3f2b8",
+        "module_sha256": "dc6f5f7770bea0f9a531ce68a2acfd9e8a54971af1062be684d303aa9c50a265"
       }
     },
     {

@@ -14,6 +14,7 @@ COMMIT = "eff4ed5db9cb3ca7a44d17d258aa962f69ed69a1"
 SOURCE = "MathlibExt/NumberTheory/ModularForms/RamanujanExponent.lean"
 SOURCE_BLOB = "d9c167e66b88b4f8051e22b0df1db96d786222f5"
 LICENSE_BLOB = "010649b7a667d0a6ac6ae9ad56e45102a51a86dd"
+NOTICE_BLOB = "ca1013332f0dc08b69faead4a878f4587954c024"
 TOOLCHAIN = "leanprover/lean4:v4.33.0"
 MATHLIB = "db584cd6d46c92f209a44c0f1c829460d327499d"
 START = "/-- **Family of local exponents.**"
@@ -34,6 +35,7 @@ def fetch(path, expected):
 def main():
     original = fetch(SOURCE, SOURCE_BLOB)
     license_bytes = fetch("LICENSE", LICENSE_BLOB)
+    notice_bytes = fetch("NOTICE", NOTICE_BLOB)
     source = original.decode("utf-8")
     if source.count(START) != 1 or source.count(STOP) != 1:
         raise RuntimeError("Source slice boundaries changed")
@@ -71,7 +73,7 @@ def main():
     receipt = {
         "status": "MATERIALIZED_SOURCE_ONLY_NOT_COMPILED",
         "repository": REPOSITORY, "commit": COMMIT, "source_path": SOURCE,
-        "upstream_blob": SOURCE_BLOB, "license_blob": LICENSE_BLOB,
+        "upstream_blob": SOURCE_BLOB, "license_blob": LICENSE_BLOB, "notice_blob": NOTICE_BLOB,
         "toolchain": TOOLCHAIN, "mathlib": MATHLIB,
         "retained_slice_sha256": sha256(numerical.encode("utf-8")).hexdigest(),
         "candidate_module_git_blob": git_blob(adapted),
@@ -80,7 +82,7 @@ def main():
         "lean_execution": "NONE",
     }
     files = {
-        SOURCE: adapted, "LICENSE": license_bytes,
+        SOURCE: adapted, "LICENSE": license_bytes, "NOTICE": notice_bytes,
         "lean-toolchain": (TOOLCHAIN + "\n").encode(),
         "lakefile.toml": package,
         "MathlibExt.lean": b"module\npublic import MathlibExt.NumberTheory.ModularForms.RamanujanExponent\n",

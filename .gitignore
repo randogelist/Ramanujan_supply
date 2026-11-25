@@ -1,5 +1,4 @@
 .lake/
 *.olean
 *.ilean
-vendor/atlas-ramanujan-4.33/
 vendor/.atlas-stage-*/

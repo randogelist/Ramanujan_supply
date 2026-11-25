@@ -21,9 +21,10 @@
   ],
   "lean_execution": "NONE",
   "root_closed": false,
-  "import_infrastructure": "BACKPORT_SOURCE_CANDIDATE_NOT_COMPILED",
+  "import_infrastructure": "MATERIALIZED_BACKPORT_SOURCE_NOT_COMPILED",
   "notes": [
     "Prepared isolated provider source recipe and GL1 compatibility smoke candidate; no compilation or audit.",
-    "All ten Mathlib declaration names found in exact 4.33 source. No evidence promotion."
+    "All ten Mathlib declaration names found in exact 4.33 source. No evidence promotion.",
+    "Pinned upstream source, license and NOTICE byte hashes matched; isolated provider materialized in Git; source lock prepared. This is static source preparation, not kernel evidence."
   ]
 }

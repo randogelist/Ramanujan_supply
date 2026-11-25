@@ -19,7 +19,7 @@ RAMANUJAN SUPPLY INDEX
   related theorem: ramanujanExponentOf_eq_zero_iff
   status: PROPOSED_EXTERNAL_SOURCE_NOT_VERIFIED
 [IMPORT INFRASTRUCTURE]
-  status: BACKPORT_SOURCE_CANDIDATE_NOT_COMPILED
+  status: MATERIALIZED_BACKPORT_SOURCE_NOT_COMPILED
   module: RamanujanSupply
   toolchain: leanprover/lean4:v4.33.0
   Mathlib commit: db584cd6d46c92f209a44c0f1c829460d327499d
@@ -32,7 +32,9 @@ RAMANUJAN SUPPLY INDEX
   base: 832e8032b825cc777c590e8ac02adea71e81626f
   recipe: migration/materialize_atlas.py
   smoke: audit/GL1CompatibilitySmoke.lean (NOT EXECUTED)
-  materialization: PENDING_NETCUP
+  materialization: TRACKED_SOURCE_ONLY
+  source lock: migration/SOURCE_LOCK.json
+  static verifier: migration/verify_vendor.py
   main: unchanged
 [OPEN OBLIGATIONS]
   OBS_FAMILY: genuine NSE family and compatibility
