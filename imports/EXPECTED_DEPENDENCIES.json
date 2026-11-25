@@ -1,6 +1,6 @@
 {
   "schema": "expected-dependency-revisions-v1",
-  "status": "REFERENCE_ONLY_NOT_RESOLVED_DOWNSTREAM_MANIFEST",
+  "status": "STATIC_DOWNSTREAM_MANIFEST_CANDIDATE_PIN_MATCH_NOT_LAKE_VALIDATED",
   "toolchain": "leanprover/lean4:v4.33.0",
   "mathlib_upstream_manifest": {
     "repository": "leanprover-community/mathlib4",
@@ -70,5 +70,8 @@
       "url": "https://github.com/leanprover/lean4-cli",
       "rev": "6130a47896ce867c6a4a55373441e59e565bad0f"
     }
-  ]
+  ],
+  "candidate_manifest": "lake-manifest.json",
+  "lake_manifest_format": "1.2.0",
+  "verified_resolution": false
 }

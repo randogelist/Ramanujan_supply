@@ -26,7 +26,8 @@
     "Prepared isolated provider source recipe and GL1 compatibility smoke candidate; no compilation or audit.",
     "All ten Mathlib declaration names found in exact 4.33 source. No evidence promotion.",
     "Pinned upstream source, license and NOTICE byte hashes matched; isolated provider materialized in Git; source lock prepared. This is static source preparation, not kernel evidence.",
-    "Compared all ten registered native Mathlib declaration headers across the exact 4.33 and 4.36 sources; headers match. Prepared anonymous type/definition contracts for 18 registered declarations; no Lean elaboration or kernel audit."
+    "Compared all ten registered native Mathlib declaration headers across the exact 4.33 and 4.36 sources; headers match. Prepared anonymous type/definition contracts for 18 registered declarations; no Lean elaboration or kernel audit.",
+    "Recovered existing persistent Netcup relay source; staged-compatible root Lake configuration and static downstream manifest candidate prepared. All ten package pins checked against expected dependency data. No Lake resolution, relay submission, build or audit."
   ],
   "static_interface_comparison": {
     "native_headers_compared": 10,
@@ -34,5 +35,11 @@
     "atlas_registered_source_bodies_retained": 8,
     "elaborated_types_verified": 0,
     "status": "STATIC_SOURCE_ONLY"
+  },
+  "netcup_handoff": {
+    "status": "PREPARED_NOT_SUBMITTED",
+    "manifest": "STATIC_CANDIDATE_NOT_LAKE_VALIDATED",
+    "package_pin_matches": 10,
+    "live_transport": "UNVERIFIED"
   }
 }

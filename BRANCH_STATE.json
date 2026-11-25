@@ -21,8 +21,8 @@
     {
       "id": "OBS_NETCUP",
       "blocked_edge": "SOURCE_CANDIDATE -> NETCUP_WORK_PASS",
-      "cause": "No authenticated Netcup execution channel, resolved Lake manifest, build or audit receipt. Provider source is now materialized in Git.",
-      "unresolved_requirement": "Use the tracked provider and validate exact dependencies, compile and audit on Netcup only."
+      "cause": "Existing RH-Spine persistent relay source recovered, but no live authenticated session or compile receipt verified; root Lake config converted and exact manifest candidate prepared.",
+      "unresolved_requirement": "Authorize and stage exact work request; verify live relay, actual dependency resolution/checkouts, external builds and audits; do not promote a service PASS without matching evidence."
     },
     {
       "id": "OBS_ATLAS_BACKPORT",

@@ -1,0 +1,38 @@
+{
+  "schema": "ramanujan-netcup-handoff-v1",
+  "status": "PREPARED_NOT_SUBMITTED",
+  "transport": {
+    "name": "NETCUP_PERSISTENT_RELAY_V1",
+    "repository": "randogelist/RH-Spine",
+    "branch": "ops/netcup-gpt-endpoint",
+    "inspected_commit": "e0f2100ebd3fba754c4e416c234625c0d6333eec",
+    "gateway_source_blob": "8b4ed4d5dd01dc4f92933f341f42f76a2a8984f3",
+    "api_schema": "netcup-gpt-work-request-v1",
+    "operation": "LEAN_PROJECT_WORK_PASS",
+    "transport_invokes_lean": false,
+    "live_availability": "UNVERIFIED"
+  },
+  "source_repository": "randogelist/Ramanujan_supply",
+  "source_branch": "adapter/backwards-migration",
+  "source_mode": "EXACT_COMMIT",
+  "source_commit_policy": "Select exact committed candidate during staging; no self-referential hash.",
+  "expected_toolchain": "leanprover/lean4:v4.33.0",
+  "expected_mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "build_targets": [
+    "RamanujanSupply"
+  ],
+  "audit_files": [
+    "audit/EndpointChecks.lean",
+    "audit/AtlasTypeContracts.lean",
+    "audit/MathlibTypeContracts.lean",
+    "audit/GL1CompatibilitySmoke.lean"
+  ],
+  "run_mathlib_cache_get": true,
+  "timeout_seconds": 10800,
+  "evidence_limit": "Mutable Netcup work result only; no promotion until source, actual dependency revisions, types and transitive axioms are checked. No final pass or publication.",
+  "obstructions": [
+    "No live authenticated relay or work-pass receipt verified.",
+    "Inspected gateway unconditionally runs lake update and does not invoke the project's Python preflight before build; check actual manifest and dependency state separately. A service PASS alone cannot certify this migration."
+  ],
+  "authorization": "STAGING_ONLY; do not submit or push to relay on go on"
+}

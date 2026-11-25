@@ -26,7 +26,10 @@ RAMANUJAN SUPPLY INDEX
   source groups: ID000001 through ID000006
   canonical declarations: imports/ENDPOINTS.json
   expected dependencies: imports/EXPECTED_DEPENDENCIES.json
-  downstream Lake manifest: PENDING_NETCUP_RESOLUTION
+  downstream Lake manifest: STATIC_CANDIDATE_NOT_LAKE_VALIDATED
+  10 dependency pins: static match
+  relay handoff: migration/NETCUP_HANDOFF.json (NOT SUBMITTED)
+  relay live availability: UNVERIFIED
   audit: audit/EndpointChecks.lean (NOT EXECUTED)
   static comparison: 10/10 native Mathlib declaration headers match
   contracts: audit/AtlasTypeContracts.lean; audit/MathlibTypeContracts.lean (NOT EXECUTED)
