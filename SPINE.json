@@ -1,0 +1,17 @@
+{
+  "schema": "governed-spine-v1",
+  "project_id": "RAMANUJAN_SUPPLY_0001",
+  "active_spine": null,
+  "ordered_nodes": [],
+  "required_bridges": [],
+  "chain_status": "OPEN_CHAIN",
+  "integrated_status": "NOT_STARTED",
+  "sealed": false,
+  "proposed_route": {
+    "name": "symmetric-power-temperedness",
+    "status": "PROPOSED",
+    "first_arithmetic_obstruction": "OBS_FUNCTORIALITY",
+    "nse_scope_obstruction": "OBS_FAMILY"
+  },
+  "lean_execution": "NONE"
+}

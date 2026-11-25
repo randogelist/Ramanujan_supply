@@ -1,0 +1,35 @@
+RAMANUJAN SUPPLY INDEX
+[PROJECT]
+  repository: randogelist/Ramanujan_supply
+  branch: main
+  project: RAMANUJAN_SUPPLY_0001
+  goal: Prove the unramified generalized Ramanujan–Petersson condition for the genuine automorphic family required by NSE-B, with the general unitary cuspidal GL_n over Q statement as a sufficient research target.
+  phase: SPINE_CONSTRUCTION
+  mode: B_TIER_PREPARATION
+  status: OPEN
+[PROVIDER]
+  repository: randogelist/workflows-paradise
+  version: 1.0.0
+  commit: 911540d4d2909ed1a99291b609a07e242167a61a
+  pin: WORKFLOW_PROVIDER.json
+[IDENTITY CANDIDATE]
+  ID000001: Atlas-Lean RamanujanExponent.lean
+  provider commit: eff4ed5db9cb3ca7a44d17d258aa962f69ed69a1
+  declaration: MathlibExt.NumberTheory.RamanujanExponent.GeneralizedRamanujanFor
+  related theorem: ramanujanExponentOf_eq_zero_iff
+  status: PROPOSED_EXTERNAL_SOURCE_NOT_VERIFIED
+[OPEN OBLIGATIONS]
+  OBS_FAMILY: genuine NSE family and compatibility
+  OBS_FUNCTORIALITY: unbounded compatible symmetric-power lifts or alternative local bounds
+  OBS_NETCUP: persistent workspace and exact compile/audit evidence
+[EVIDENCE]
+  Netcup work passes: 0
+  Netcup final passes: 0
+  CI-published binaries: 0
+  frozen bridges: 0
+  sealed spines: 0
+  goal reached: FALSE
+[CONTROL]
+  README.md, GPT.txt, WORKFLOW_PROVIDER.json, PROJECT_STATE.json, BRANCH_STATE.json
+  NODES.json, BRIDGES.json, SPINE.json, REGISTRIES.json, EVIDENCE.json, INIT_REPORT.md, AGENTS.md
+  no local Lean/Lake/kernel audit; no GitHub Lean compilation

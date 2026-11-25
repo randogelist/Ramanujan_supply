@@ -1,0 +1,14 @@
+{
+  "schema": "governed-project-state-v1",
+  "project_id": "RAMANUJAN_SUPPLY_0001",
+  "project_goal": "Prove the unramified generalized Ramanujan–Petersson condition for the genuine automorphic family required by NSE-B, with the general unitary cuspidal GL_n over Q statement as a sufficient research target.",
+  "structural_phase": "SPINE_CONSTRUCTION",
+  "active_spine": null,
+  "status": "OPEN",
+  "provider_pin": "WORKFLOW_PROVIDER.json",
+  "notes": [
+    "Initial goal interpreted from user's request; not a proof claim.",
+    "General unramified GL_n/Q target sufficient; exact NSE family pending.",
+    "No active research branch authorized."
+  ]
+}

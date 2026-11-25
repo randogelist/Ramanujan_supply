@@ -1,0 +1,29 @@
+{
+  "schema": "governed-branch-state-v1",
+  "branch": "main",
+  "role": "MAIN",
+  "active_scope": "RAMANUJAN_SUPPLY_0001",
+  "local_target": null,
+  "evidence_status": "NONE",
+  "obstructions": [
+    {
+      "id": "OBS_FAMILY",
+      "blocked_edge": "NSE_CORE -> GENUINE_AUTOMORPHIC_FAMILY",
+      "cause": "Exact nonvacuous NSE automorphic family and local compatibility have not been established.",
+      "unresolved_requirement": "Specify and prove a genuine realization of the core, including rank, places and Satake normalization."
+    },
+    {
+      "id": "OBS_FUNCTORIALITY",
+      "blocked_edge": "GENUINE_AUTOMORPHIC_FAMILY -> UNBOUNDED_SYMMETRIC_POWER_LIFTS",
+      "cause": "Arbitrarily high compatible automorphic symmetric-power lifts with unitary cuspidal constituents are not known in general.",
+      "unresolved_requirement": "Prove the required lift existence, or independently establish equivalent local estimates for the identified family."
+    },
+    {
+      "id": "OBS_NETCUP",
+      "blocked_edge": "SOURCE_CANDIDATE -> NETCUP_WORK_PASS",
+      "cause": "No authenticated Netcup session, pinned project dependency manifest, or compile receipt has been established in this project.",
+      "unresolved_requirement": "Provision persistent Netcup workspace and exact dependency/toolchain pins; obtain source-matched results."
+    }
+  ],
+  "provider_pin_file": "WORKFLOW_PROVIDER.json"
+}

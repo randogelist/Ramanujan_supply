@@ -1,0 +1,52 @@
+{
+  "schema": "governed-registries-v1",
+  "project_id": "RAMANUJAN_SUPPLY_0001",
+  "projects": [
+    {
+      "id": "RAMANUJAN_SUPPLY_0001",
+      "goal": "Prove the unramified generalized Ramanujan–Petersson condition for the genuine automorphic family required by NSE-B, with the general unitary cuspidal GL_n over Q statement as a sufficient research target."
+    }
+  ],
+  "spines": [],
+  "nodes": [],
+  "endpoints": [],
+  "bridges": [],
+  "identities": [
+    {
+      "id": "ID000001",
+      "status": "PROPOSED",
+      "kind": "EXTERNAL_HYPOTHESIS_ENDPOINT_SOURCE",
+      "repository": "facebookresearch/atlas-lean",
+      "commit": "eff4ed5db9cb3ca7a44d17d258aa962f69ed69a1",
+      "path": "MathlibExt/NumberTheory/ModularForms/RamanujanExponent.lean",
+      "blob": "d9c167e66b88b4f8051e22b0df1db96d786222f5",
+      "module": "MathlibExt.NumberTheory.ModularForms.RamanujanExponent",
+      "declaration": "MathlibExt.NumberTheory.RamanujanExponent.GeneralizedRamanujanFor",
+      "related_declarations": [
+        "MathlibExt.NumberTheory.RamanujanExponent.LocalExponentFamily",
+        "MathlibExt.NumberTheory.RamanujanExponent.ramanujanExponentOf_eq_zero_iff",
+        "MathlibExt.NumberTheory.RamanujanExponent.IsSatakePair"
+      ],
+      "toolchain_upstream": "leanprover/lean4:v4.36.0",
+      "test_path": "MathlibExtTest/NumberTheory/ModularForms/RamanujanExponent.lean",
+      "test_blob": "541c3194cad6bfcbd68092577c5d366b3c4e181b",
+      "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
+      "netcup_verified": false,
+      "semantic_adapter": "OPEN",
+      "scope": "Explicit numerical local-exponent families; not actual automorphic data or conjecture proof"
+    }
+  ],
+  "adapters": [],
+  "binary_artifacts": [],
+  "trigger_events": [],
+  "seals": [],
+  "admission_checkers": [],
+  "witness_candidates": [],
+  "workflow_provider_pins": [
+    {
+      "repository": "randogelist/workflows-paradise",
+      "commit": "911540d4d2909ed1a99291b609a07e242167a61a",
+      "version": "1.0.0"
+    }
+  ]
+}

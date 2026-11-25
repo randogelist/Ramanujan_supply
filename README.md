@@ -1,0 +1,49 @@
+# Ramanujan Supply
+
+Governed downstream proof project for the arithmetic input to Navier–Stokes Fefferman B.
+
+## Formal current state
+
+| Field | Value |
+|---|---|
+| Project | RAMANUJAN_SUPPLY_0001 |
+| Branch | main |
+| Project goal | Prove the unramified generalized Ramanujan–Petersson condition for the genuine automorphic family required by NSE-B, with the general unitary cuspidal GL_n over Q statement as a sufficient research target. |
+| Workflow authority | randogelist/workflows-paradise v1.0.0 |
+| Exact provider commit | `911540d4d2909ed1a99291b609a07e242167a61a` |
+| Structural phase | SPINE_CONSTRUCTION |
+| Active Spine | NONE |
+| Mode | B_TIER_PREPARATION |
+| Evidence | NONE (external source located; not project-verified) |
+| Netcup work/final passes | 0 / 0 |
+| Published binaries / frozen bridges / seals | 0 / 0 / 0 |
+
+## Mathematical scope
+
+At an unramified finite prime p, for a genuine cuspidal automorphic representation π of GL_n over Q with unitary central character, use unitary-normalized Satake parameters α_{π,j}(p). The general sufficient target is that every such parameter has absolute value 1. The NSE-specific target restricts this quantification to the genuine family actually required by the core adapter. Its identity, rank, and compatibility remain open. A restricted known case cannot replace the project target without a proved restriction. The abstract predicate must not be satisfied by arbitrarily assigning zero exponents or using an empty family.
+
+## Canonical external identity candidate
+
+Atlas-Lean provides a local-exponent numerical interface, not the full automorphic realization or a proof of generalized Ramanujan. The exact source and test references are in REGISTRIES.json. Preserve its canonical declaration names; do not copy or shadow endpoints. The upstream Lean version is 4.36.0; project toolchain and manifest compatibility are pending Netcup preparation.
+
+## Architecture and next step
+
+The candidate research direction is the established Langlands symmetric-power reduction: unbounded compatible lifts with unitary cuspidal constituents and local bounds force the original local exponents to vanish. The existence of those lifts is an open obligation in general, not a proved input. Literature-backed specializations must be justified by a genuine family adapter.
+
+This main branch records architecture and registries only. No observer, spine, endpoint-recompiler, bridge, adapter, or seal branch has been authorized or created. The next step is a branch-authenticated observer route with exact node meanings and first blocked edge. No mathematical closure is claimed.
+
+## Workflow
+
+On Init, resolve branch, read WORKFLOW_PROVIDER.json, read the pinned provider README.md/GPT.txt/INDEX-WORTHY.txt, then local README.md/GPT.txt/INDEX-WORTHY.txt and recover all state. Only CHANGE changes an established project goal. No local or assistant-side Lean/Lake or kernel audit. Netcup alone compiles in a persistent pinned environment; GitHub Actions may only validate, authenticate receipts, verify hashes and publish unchanged packages. No CI workflow is installed or requested at this stage. Unknown evidence is not a pass.
+
+## State surfaces
+
+PROJECT_STATE.json, BRANCH_STATE.json, NODES.json, BRIDGES.json, SPINE.json, REGISTRIES.json, EVIDENCE.json, INIT_REPORT.md, GPT.txt, INDEX-WORTHY.txt, AGENTS.md, WORKFLOW_PROVIDER.json.
+
+## Literature route references (not verified Lean inputs)
+
+- Blomer and Brumley, The role of the Ramanujan conjecture in analytic number theory, section 5: https://webusers.imj-prg.fr/~farrell.brumley/Research_files/BB-BAMS.pdf
+- Newton and Thorne, Symmetric power functoriality for Hilbert modular forms: https://annals.math.princeton.edu/2026/203-1/p04
+- Potential automorphy over CM fields, Annals of Mathematics 197 (2023), Theorem 1.0.2: https://math.uchicago.edu/~fcale/papers/Ramanujan.pdf
+
+These references are research leads, not kernel evidence or proofs for the unidentified NSE family.

@@ -1,0 +1,3 @@
+# Project instructions
+
+Read WORKFLOW_PROVIDER.json and the three pinned primary provider files before acting. Recover local controls and state. Provider is authoritative. Main contains architecture, registries, frozen interfaces and published evidence only. Do not create research branches without branch authentication. Never execute Lean, Lake or kernel audits locally or through GitHub Actions; Netcup only. Retain unverified candidates and report obstruction. Do not substitute numerical fake families for genuine automorphic data or promote unsupported evidence. Preserve goal unless CHANGE is explicitly issued.

@@ -1,0 +1,19 @@
+{
+  "schema": "governed-evidence-v1",
+  "project_id": "RAMANUJAN_SUPPLY_0001",
+  "evidence_status": "NONE",
+  "source_candidates": 0,
+  "netcup_work_passes": 0,
+  "trigger_ready": 0,
+  "netcup_final_passes": 0,
+  "ci_published_binaries": 0,
+  "frozen_unconditional_bridges": 0,
+  "verified_spine_fragments": 0,
+  "sealed_spines": 0,
+  "records": [],
+  "external_source_discovery": [
+    "ID000001"
+  ],
+  "lean_execution": "NONE",
+  "root_closed": false
+}
