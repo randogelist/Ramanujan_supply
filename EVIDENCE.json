@@ -2,7 +2,7 @@
   "schema": "governed-evidence-v1",
   "project_id": "RAMANUJAN_SUPPLY_0001",
   "evidence_status": "NONE",
-  "source_candidates": 0,
+  "source_candidates": 1,
   "netcup_work_passes": 0,
   "trigger_ready": 0,
   "netcup_final_passes": 0,
@@ -12,8 +12,17 @@
   "sealed_spines": 0,
   "records": [],
   "external_source_discovery": [
-    "ID000001"
+    "ID000001",
+    "ID000002",
+    "ID000003",
+    "ID000004",
+    "ID000005",
+    "ID000006"
   ],
   "lean_execution": "NONE",
-  "root_closed": false
+  "root_closed": false,
+  "import_infrastructure": "PREPARED_NOT_COMPILED",
+  "notes": [
+    "One import-only source candidate, no new theorem proof candidates, no Netcup receipt. Project evidence status NONE; no promotion."
+  ]
 }

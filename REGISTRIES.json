@@ -33,7 +33,162 @@
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
       "netcup_verified": false,
       "semantic_adapter": "OPEN",
-      "scope": "Explicit numerical local-exponent families; not actual automorphic data or conjecture proof"
+      "scope": "Explicit numerical local-exponent families; not actual automorphic data or conjecture proof",
+      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "canonical_declarations": [
+        {
+          "name": "MathlibExt.NumberTheory.RamanujanExponent.LocalExponentFamily",
+          "kind": "definition"
+        },
+        {
+          "name": "MathlibExt.NumberTheory.RamanujanExponent.GeneralizedRamanujanFor",
+          "kind": "predicate"
+        },
+        {
+          "name": "MathlibExt.NumberTheory.RamanujanExponent.ramanujanExponentOf",
+          "kind": "definition"
+        },
+        {
+          "name": "MathlibExt.NumberTheory.RamanujanExponent.ramanujanExponentOf_eq_zero_iff",
+          "kind": "proof source"
+        },
+        {
+          "name": "MathlibExt.NumberTheory.RamanujanExponent.IsAdmissible",
+          "kind": "predicate"
+        },
+        {
+          "name": "MathlibExt.NumberTheory.RamanujanExponent.isAdmissible_iff_ramanujanExponentOf_le",
+          "kind": "proof source"
+        },
+        {
+          "name": "MathlibExt.NumberTheory.RamanujanExponent.IsSatakePair",
+          "kind": "predicate"
+        },
+        {
+          "name": "MathlibExt.NumberTheory.RamanujanExponent.hecke_norm_le_two_mul_rpow_of_isSatakePair",
+          "kind": "proof source"
+        }
+      ]
+    },
+    {
+      "id": "ID000002",
+      "status": "PROPOSED",
+      "kind": "EXTERNAL_REUSABLE_SOURCE",
+      "repository": "leanprover-community/mathlib4",
+      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "path": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean",
+      "blob": "fad2a4b54fc0ddb657a572e87438db83fef6b9cd",
+      "module": "Mathlib.NumberTheory.DirichletCharacter.Bounds",
+      "canonical_declarations": [
+        {
+          "name": "DirichletCharacter.unit_norm_eq_one",
+          "kind": "proof source"
+        },
+        {
+          "name": "DirichletCharacter.norm_le_one",
+          "kind": "proof source"
+        }
+      ],
+      "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
+      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "netcup_verified": false,
+      "scope": "Unit values have norm 1; applies to genuine Dirichlet characters at units."
+    },
+    {
+      "id": "ID000003",
+      "status": "PROPOSED",
+      "kind": "EXTERNAL_REUSABLE_SOURCE",
+      "repository": "leanprover-community/mathlib4",
+      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
+      "blob": "e0d13faa5551cc25aea762d88ca8a0b2bd6979c5",
+      "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+      "canonical_declarations": [
+        {
+          "name": "Real.rpow_right_inj",
+          "kind": "proof source"
+        },
+        {
+          "name": "Real.strictMono_rpow_of_base_gt_one",
+          "kind": "proof source"
+        }
+      ],
+      "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
+      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "netcup_verified": false,
+      "scope": "Injectivity in real exponent for positive base unequal to 1."
+    },
+    {
+      "id": "ID000004",
+      "status": "PROPOSED",
+      "kind": "EXTERNAL_REUSABLE_SOURCE",
+      "repository": "leanprover-community/mathlib4",
+      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "path": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
+      "blob": "b7f9c31d582181aeea53a378c1c361570ae12cb4",
+      "module": "Mathlib.NumberTheory.DirichletCharacter.Orthogonality",
+      "canonical_declarations": [
+        {
+          "name": "DirichletCharacter.sum_char_inv_mul_char_eq",
+          "kind": "proof source"
+        },
+        {
+          "name": "DirichletCharacter.card_eq_totient_of_hasEnoughRootsOfUnity",
+          "kind": "proof source"
+        }
+      ],
+      "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
+      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "netcup_verified": false,
+      "scope": "Finite character orthogonality and completeness cardinality; positive modulus and enough roots of unity."
+    },
+    {
+      "id": "ID000005",
+      "status": "PROPOSED",
+      "kind": "EXTERNAL_REUSABLE_SOURCE",
+      "repository": "leanprover-community/mathlib4",
+      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "path": "Mathlib/Analysis/Fourier/FiniteAbelian/Orthogonality.lean",
+      "blob": "2144b9ad7d4884cbc6073fd0c6491e833165d121",
+      "module": "Mathlib.Analysis.Fourier.FiniteAbelian.Orthogonality",
+      "canonical_declarations": [
+        {
+          "name": "AddChar.wInner_cWeight_eq_boole",
+          "kind": "proof source"
+        }
+      ],
+      "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
+      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "netcup_verified": false,
+      "scope": "Orthonormal characters for normalized inner product on finite additive abelian group."
+    },
+    {
+      "id": "ID000006",
+      "status": "PROPOSED",
+      "kind": "EXTERNAL_REUSABLE_SOURCE",
+      "repository": "leanprover-community/mathlib4",
+      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
+      "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b",
+      "module": "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality",
+      "canonical_declarations": [
+        {
+          "name": "AddChar.complexBasis",
+          "kind": "definition"
+        },
+        {
+          "name": "AddChar.card_eq",
+          "kind": "proof source"
+        },
+        {
+          "name": "AddChar.doubleDualEquiv",
+          "kind": "definition"
+        }
+      ],
+      "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
+      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "netcup_verified": false,
+      "scope": "Complete character basis, cardinality, duality; multiplicative units need explicit Additive transport."
     }
   ],
   "adapters": [],
@@ -48,5 +203,13 @@
       "commit": "911540d4d2909ed1a99291b609a07e242167a61a",
       "version": "1.0.0"
     }
-  ]
+  ],
+  "endpoint_imports": {
+    "manifest": "imports/ENDPOINTS.json",
+    "module": "RamanujanSupply",
+    "status": "PREPARED_NOT_COMPILED",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "expected_dependency_manifest": "imports/EXPECTED_DEPENDENCIES.json",
+    "downstream_lake_manifest": "PENDING_NETCUP_RESOLUTION"
+  }
 }

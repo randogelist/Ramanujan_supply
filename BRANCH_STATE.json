@@ -21,8 +21,8 @@
     {
       "id": "OBS_NETCUP",
       "blocked_edge": "SOURCE_CANDIDATE -> NETCUP_WORK_PASS",
-      "cause": "No authenticated Netcup session, pinned project dependency manifest, or compile receipt has been established in this project.",
-      "unresolved_requirement": "Provision persistent Netcup workspace and exact dependency/toolchain pins; obtain source-matched results."
+      "cause": "No authenticated Netcup session, resolved downstream Lake manifest, or compile receipt has been established. Toolchain and direct dependency candidates pinned.",
+      "unresolved_requirement": "Resolve and verify downstream manifest against expected exact dependency pins on persistent Netcup; obtain source-matched compile and audit receipts."
     }
   ],
   "provider_pin_file": "WORKFLOW_PROVIDER.json"

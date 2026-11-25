@@ -18,6 +18,16 @@ RAMANUJAN SUPPLY INDEX
   declaration: MathlibExt.NumberTheory.RamanujanExponent.GeneralizedRamanujanFor
   related theorem: ramanujanExponentOf_eq_zero_iff
   status: PROPOSED_EXTERNAL_SOURCE_NOT_VERIFIED
+[IMPORT INFRASTRUCTURE]
+  status: PREPARED_NOT_COMPILED
+  module: RamanujanSupply
+  toolchain: leanprover/lean4:v4.36.0
+  Mathlib commit: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+  source groups: ID000001 through ID000006
+  canonical declarations: imports/ENDPOINTS.json
+  expected dependencies: imports/EXPECTED_DEPENDENCIES.json
+  downstream Lake manifest: PENDING_NETCUP_RESOLUTION
+  audit: audit/EndpointChecks.lean (NOT EXECUTED)
 [OPEN OBLIGATIONS]
   OBS_FAMILY: genuine NSE family and compatibility
   OBS_FUNCTORIALITY: unbounded compatible symmetric-power lifts or alternative local bounds

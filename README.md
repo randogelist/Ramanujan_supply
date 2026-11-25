@@ -24,13 +24,13 @@ At an unramified finite prime p, for a genuine cuspidal automorphic representati
 
 ## Canonical external identity candidate
 
-Atlas-Lean provides a local-exponent numerical interface, not the full automorphic realization or a proof of generalized Ramanujan. The exact source and test references are in REGISTRIES.json. Preserve its canonical declaration names; do not copy or shadow endpoints. The upstream Lean version is 4.36.0; project toolchain and manifest compatibility are pending Netcup preparation.
+Atlas-Lean provides a local-exponent numerical interface, not the full automorphic realization or a proof of generalized Ramanujan. The exact source and test references are in REGISTRIES.json. Preserve its canonical declaration names; do not copy or shadow endpoints. The project now pins Lean 4.36.0, Atlas and its exact Mathlib dependency. The import-only module `RamanujanSupply.lean`, `lakefile.toml`, and `imports/ENDPOINTS.json` are prepared. Six source identity groups cover the Ramanujan numerical interface, Dirichlet norm bounds, real-power injectivity, character orthogonality and finite abelian duality. The downstream Lake manifest, Netcup compilation and audit remain pending. No theorem is copied or shadowed.
 
 ## Architecture and next step
 
 The candidate research direction is the established Langlands symmetric-power reduction: unbounded compatible lifts with unitary cuspidal constituents and local bounds force the original local exponents to vanish. The existence of those lifts is an open obligation in general, not a proved input. Literature-backed specializations must be justified by a genuine family adapter.
 
-This main branch records architecture and registries only. No observer, spine, endpoint-recompiler, bridge, adapter, or seal branch has been authorized or created. The next step is a branch-authenticated observer route with exact node meanings and first blocked edge. No mathematical closure is claimed.
+This main branch records architecture, registries and import-only dependency infrastructure, not active unfinished bridge proof payloads. No observer, spine, endpoint-recompiler, bridge, adapter, or seal branch has been authorized or created. The next step is a branch-authenticated observer route with exact node meanings and first blocked edge. No mathematical closure is claimed.
 
 ## Workflow
 
