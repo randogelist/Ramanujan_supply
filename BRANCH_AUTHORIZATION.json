@@ -1,0 +1,21 @@
+{
+  "schema": "branch-authorization-v1",
+  "branch": "adapter/backwards-migration",
+  "base_revision": "832e8032b825cc777c590e8ac02adea71e81626f",
+  "role": "ADAPTER",
+  "source": "User explicitly requested Lean 4.33 backwards migration branch",
+  "scope": "Source-level toolchain backport of registered identities and compatibility smoke",
+  "endpoints": [
+    "ID000001",
+    "ID000002",
+    "ID000003",
+    "ID000004",
+    "ID000005",
+    "ID000006"
+  ],
+  "target": "Lean 4.33.0 canonical endpoint compatibility",
+  "proposed_merge_destination": "main",
+  "merge_authorized": false,
+  "lean_execution": "NETCUP_ONLY",
+  "status": "CONSUMED_FOR_BRANCH_CREATION"
+}

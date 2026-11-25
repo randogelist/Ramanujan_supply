@@ -34,7 +34,7 @@
       "netcup_verified": false,
       "semantic_adapter": "OPEN",
       "scope": "Explicit numerical local-exponent families; not actual automorphic data or conjecture proof",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "ISOLATED_PROVIDER_BACKPORT_RECIPE_PREPARED",
       "canonical_declarations": [
         {
           "name": "MathlibExt.NumberTheory.RamanujanExponent.LocalExponentFamily",
@@ -68,16 +68,25 @@
           "name": "MathlibExt.NumberTheory.RamanujanExponent.hecke_norm_le_two_mul_rpow_of_isSatakePair",
           "kind": "proof source"
         }
-      ]
+      ],
+      "migration": {
+        "status": "ISOLATED_PROVIDER_RECIPE_PREPARED",
+        "upstream_toolchain": "leanprover/lean4:v4.36.0",
+        "target_toolchain": "leanprover/lean4:v4.33.0",
+        "provider_package_path": "vendor/atlas-ramanujan-4.33",
+        "recipe": "migration/materialize_atlas.py",
+        "compiled": false,
+        "scope": "Unchanged numerical declaration bodies; finite-place and Selberg tail omitted; no genuine automorphic realization."
+      }
     },
     {
       "id": "ID000002",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean",
-      "blob": "fad2a4b54fc0ddb657a572e87438db83fef6b9cd",
+      "blob": "624525b93fbcdda02dac7628a86e3a71eed86652",
       "module": "Mathlib.NumberTheory.DirichletCharacter.Bounds",
       "canonical_declarations": [
         {
@@ -90,18 +99,26 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Unit values have norm 1; applies to genuine Dirichlet characters at units."
+      "scope": "Unit values have norm 1; applies to genuine Dirichlet characters at units.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "fad2a4b54fc0ddb657a572e87438db83fef6b9cd"
+      }
     },
     {
       "id": "ID000003",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
-      "blob": "e0d13faa5551cc25aea762d88ca8a0b2bd6979c5",
+      "blob": "4fa7722f332deb748b54c7b0bda553bb1b979ad0",
       "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
       "canonical_declarations": [
         {
@@ -114,18 +131,26 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Injectivity in real exponent for positive base unequal to 1."
+      "scope": "Injectivity in real exponent for positive base unequal to 1.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "e0d13faa5551cc25aea762d88ca8a0b2bd6979c5"
+      }
     },
     {
       "id": "ID000004",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
-      "blob": "b7f9c31d582181aeea53a378c1c361570ae12cb4",
+      "blob": "18d2f9c69192ed3415716487164744b36d4a4e9f",
       "module": "Mathlib.NumberTheory.DirichletCharacter.Orthogonality",
       "canonical_declarations": [
         {
@@ -138,18 +163,26 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Finite character orthogonality and completeness cardinality; positive modulus and enough roots of unity."
+      "scope": "Finite character orthogonality and completeness cardinality; positive modulus and enough roots of unity.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "b7f9c31d582181aeea53a378c1c361570ae12cb4"
+      }
     },
     {
       "id": "ID000005",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/Analysis/Fourier/FiniteAbelian/Orthogonality.lean",
-      "blob": "2144b9ad7d4884cbc6073fd0c6491e833165d121",
+      "blob": "619b123068af91959127d951a3074884064b0a16",
       "module": "Mathlib.Analysis.Fourier.FiniteAbelian.Orthogonality",
       "canonical_declarations": [
         {
@@ -158,18 +191,26 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Orthonormal characters for normalized inner product on finite additive abelian group."
+      "scope": "Orthonormal characters for normalized inner product on finite additive abelian group.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "2144b9ad7d4884cbc6073fd0c6491e833165d121"
+      }
     },
     {
       "id": "ID000006",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
-      "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b",
+      "blob": "3918dfeacbc483dc9304f9dc26e147e5568ee427",
       "module": "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality",
       "canonical_declarations": [
         {
@@ -186,12 +227,33 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Complete character basis, cardinality, duality; multiplicative units need explicit Additive transport."
+      "scope": "Complete character basis, cardinality, duality; multiplicative units need explicit Additive transport.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b"
+      }
     }
   ],
-  "adapters": [],
+  "adapters": [
+    {
+      "id": "AD000001",
+      "name": "backwards-migration",
+      "branch": "adapter/backwards-migration",
+      "base": "832e8032b825cc777c590e8ac02adea71e81626f",
+      "role": "TOOLCHAIN_ENDPOINT_COMPATIBILITY",
+      "source_toolchain": "leanprover/lean4:v4.36.0",
+      "target_toolchain": "leanprover/lean4:v4.33.0",
+      "status": "PREPARED",
+      "exact_type_and_axiom_equivalence": "PENDING_NETCUP",
+      "mathematical_closure": false
+    }
+  ],
   "binary_artifacts": [],
   "trigger_events": [],
   "seals": [],
@@ -207,9 +269,10 @@
   "endpoint_imports": {
     "manifest": "imports/ENDPOINTS.json",
     "module": "RamanujanSupply",
-    "status": "PREPARED_NOT_COMPILED",
-    "toolchain": "leanprover/lean4:v4.36.0",
+    "status": "BACKPORT_SOURCE_CANDIDATE_NOT_COMPILED",
+    "toolchain": "leanprover/lean4:v4.33.0",
     "expected_dependency_manifest": "imports/EXPECTED_DEPENDENCIES.json",
-    "downstream_lake_manifest": "PENDING_NETCUP_RESOLUTION"
+    "downstream_lake_manifest": "PENDING_NETCUP_RESOLUTION",
+    "provider_materialization": "PENDING_NETCUP"
   }
 }

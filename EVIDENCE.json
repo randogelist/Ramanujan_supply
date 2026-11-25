@@ -2,7 +2,7 @@
   "schema": "governed-evidence-v1",
   "project_id": "RAMANUJAN_SUPPLY_0001",
   "evidence_status": "NONE",
-  "source_candidates": 1,
+  "source_candidates": 2,
   "netcup_work_passes": 0,
   "trigger_ready": 0,
   "netcup_final_passes": 0,
@@ -21,8 +21,9 @@
   ],
   "lean_execution": "NONE",
   "root_closed": false,
-  "import_infrastructure": "PREPARED_NOT_COMPILED",
+  "import_infrastructure": "BACKPORT_SOURCE_CANDIDATE_NOT_COMPILED",
   "notes": [
-    "One import-only source candidate, no new theorem proof candidates, no Netcup receipt. Project evidence status NONE; no promotion."
+    "Prepared isolated provider source recipe and GL1 compatibility smoke candidate; no compilation or audit.",
+    "All ten Mathlib declaration names found in exact 4.33 source. No evidence promotion."
   ]
 }

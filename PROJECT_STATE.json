@@ -9,6 +9,6 @@
   "notes": [
     "Initial goal interpreted from user's request; not a proof claim.",
     "General unramified GL_n/Q target sufficient; exact NSE family pending.",
-    "No active research branch authorized."
+    "User requested adapter/backwards-migration for Lean 4.33 source compatibility; project goal unchanged."
   ]
 }

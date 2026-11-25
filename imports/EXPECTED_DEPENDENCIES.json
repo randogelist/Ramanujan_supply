@@ -1,74 +1,74 @@
 {
   "schema": "expected-dependency-revisions-v1",
   "status": "REFERENCE_ONLY_NOT_RESOLVED_DOWNSTREAM_MANIFEST",
-  "toolchain": "leanprover/lean4:v4.36.0",
-  "atlas_upstream_manifest": {
-    "repository": "facebookresearch/atlas-lean",
-    "commit": "eff4ed5db9cb3ca7a44d17d258aa962f69ed69a1",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_upstream_manifest": {
+    "repository": "leanprover-community/mathlib4",
+    "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
     "path": "lake-manifest.json",
-    "blob": "1c81e6cfac36463b4d4cedaaae0784742869960b"
+    "blob": "1a4cd1dbe61cb8ca3779d972a6ffcd415ce50c52"
   },
   "expected_packages": [
     {
       "name": "atlas",
-      "url": "https://github.com/facebookresearch/atlas-lean",
-      "rev": "eff4ed5db9cb3ca7a44d17d258aa962f69ed69a1"
-    },
-    {
-      "name": "Physlib",
-      "url": "https://github.com/leanprover-community/physlib",
-      "rev": "7d983883c51c3b2519026b9fff4a1d9d6bc44ad2"
-    },
-    {
-      "name": "cslib",
-      "url": "https://github.com/leanprover/cslib",
-      "rev": "22b39634cb3dc80d829683ad1f65c5680b722309"
+      "type": "path",
+      "path": "vendor/atlas-ramanujan-4.33",
+      "source_commit": "eff4ed5db9cb3ca7a44d17d258aa962f69ed69a1",
+      "upstream_blob": "d9c167e66b88b4f8051e22b0df1db96d786222f5"
     },
     {
       "name": "mathlib",
+      "type": "git",
       "url": "https://github.com/leanprover-community/mathlib4",
-      "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      "rev": "db584cd6d46c92f209a44c0f1c829460d327499d"
     },
     {
       "name": "plausible",
+      "type": "git",
       "url": "https://github.com/leanprover-community/plausible",
-      "rev": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+      "rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb"
     },
     {
       "name": "LeanSearchClient",
+      "type": "git",
       "url": "https://github.com/leanprover-community/LeanSearchClient",
-      "rev": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+      "rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404"
     },
     {
       "name": "importGraph",
+      "type": "git",
       "url": "https://github.com/leanprover-community/import-graph",
-      "rev": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+      "rev": "16f02aa7642864af59f1ff0e384a015994db9118"
     },
     {
       "name": "proofwidgets",
+      "type": "git",
       "url": "https://github.com/leanprover-community/ProofWidgets4",
-      "rev": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+      "rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
     },
     {
       "name": "aesop",
+      "type": "git",
       "url": "https://github.com/leanprover-community/aesop",
-      "rev": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+      "rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e"
     },
     {
       "name": "Qq",
+      "type": "git",
       "url": "https://github.com/leanprover-community/quote4",
-      "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+      "rev": "92c15be17b7caf78c2ad767ec40f89052d908d81"
     },
     {
       "name": "batteries",
+      "type": "git",
       "url": "https://github.com/leanprover-community/batteries",
-      "rev": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+      "rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d"
     },
     {
       "name": "Cli",
+      "type": "git",
       "url": "https://github.com/leanprover/lean4-cli",
-      "rev": "50810f72af7618bee62fe9800dc26e806c188703"
+      "rev": "6130a47896ce867c6a4a55373441e59e565bad0f"
     }
-  ],
-  "rule": "Netcup must resolve its own downstream lake-manifest.json and compare every expected package revision. Missing, extra or divergent revisions require review before certification."
+  ]
 }

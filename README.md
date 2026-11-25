@@ -7,14 +7,14 @@ Governed downstream proof project for the arithmetic input to Navier–Stokes Fe
 | Field | Value |
 |---|---|
 | Project | RAMANUJAN_SUPPLY_0001 |
-| Branch | main |
+| Branch | adapter/backwards-migration |
 | Project goal | Prove the unramified generalized Ramanujan–Petersson condition for the genuine automorphic family required by NSE-B, with the general unitary cuspidal GL_n over Q statement as a sufficient research target. |
 | Workflow authority | randogelist/workflows-paradise v1.0.0 |
 | Exact provider commit | `911540d4d2909ed1a99291b609a07e242167a61a` |
 | Structural phase | SPINE_CONSTRUCTION |
 | Active Spine | NONE |
 | Mode | B_TIER_PREPARATION |
-| Evidence | NONE (external source located; not project-verified) |
+| Evidence | NONE (4.33 source backport prepared, not compiled) |
 | Netcup work/final passes | 0 / 0 |
 | Published binaries / frozen bridges / seals | 0 / 0 / 0 |
 
@@ -24,13 +24,13 @@ At an unramified finite prime p, for a genuine cuspidal automorphic representati
 
 ## Canonical external identity candidate
 
-Atlas-Lean provides a local-exponent numerical interface, not the full automorphic realization or a proof of generalized Ramanujan. The exact source and test references are in REGISTRIES.json. Preserve its canonical declaration names; do not copy or shadow endpoints. The project now pins Lean 4.36.0, Atlas and its exact Mathlib dependency. The import-only module `RamanujanSupply.lean`, `lakefile.toml`, and `imports/ENDPOINTS.json` are prepared. Six source identity groups cover the Ramanujan numerical interface, Dirichlet norm bounds, real-power injectivity, character orthogonality and finite abelian duality. The downstream Lake manifest, Netcup compilation and audit remain pending. No theorem is copied or shadowed.
+Atlas-Lean provides a local-exponent numerical interface, not the full automorphic realization or a proof of generalized Ramanujan. The exact source and test references are in REGISTRIES.json. Preserve its canonical declaration names; do not copy or shadow endpoints. This migration branch pins Lean 4.33.0 and Mathlib commit db584cd6d46c92f209a44c0f1c829460d327499d. Main retains the 4.36 reference. An isolated Atlas source backport recipe is prepared; see migration/README.md. The import-only module `RamanujanSupply.lean`, `lakefile.toml`, and `imports/ENDPOINTS.json` are prepared. Six source identity groups cover the Ramanujan numerical interface, Dirichlet norm bounds, real-power injectivity, character orthogonality and finite abelian duality. The downstream Lake manifest, Netcup compilation and audit remain pending. No theorem is copied or shadowed.
 
 ## Architecture and next step
 
 The candidate research direction is the established Langlands symmetric-power reduction: unbounded compatible lifts with unitary cuspidal constituents and local bounds force the original local exponents to vanish. The existence of those lifts is an open obligation in general, not a proved input. Literature-backed specializations must be justified by a genuine family adapter.
 
-This main branch records architecture, registries and import-only dependency infrastructure, not active unfinished bridge proof payloads. No observer, spine, endpoint-recompiler, bridge, adapter, or seal branch has been authorized or created. The next step is a branch-authenticated observer route with exact node meanings and first blocked edge. No mathematical closure is claimed.
+This user-authorized adapter branch prepares backwards migration of the registered endpoints. Main is unchanged. Next step: materialize the provider and verify dependencies and endpoints on Netcup. Mathematical bridge research remains separate. No mathematical closure is claimed.
 
 ## Workflow
 

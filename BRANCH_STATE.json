@@ -1,9 +1,9 @@
 {
   "schema": "governed-branch-state-v1",
-  "branch": "main",
-  "role": "MAIN",
-  "active_scope": "RAMANUJAN_SUPPLY_0001",
-  "local_target": null,
+  "branch": "adapter/backwards-migration",
+  "role": "ADAPTER",
+  "active_scope": "MESO",
+  "local_target": "Migrate registered numerical Ramanujan and Mathlib endpoints to Lean 4.33.0 with exact-type and axiom verification on Netcup.",
   "evidence_status": "NONE",
   "obstructions": [
     {
@@ -21,8 +21,14 @@
     {
       "id": "OBS_NETCUP",
       "blocked_edge": "SOURCE_CANDIDATE -> NETCUP_WORK_PASS",
-      "cause": "No authenticated Netcup session, resolved downstream Lake manifest, or compile receipt has been established. Toolchain and direct dependency candidates pinned.",
-      "unresolved_requirement": "Resolve and verify downstream manifest against expected exact dependency pins on persistent Netcup; obtain source-matched compile and audit receipts."
+      "cause": "No authenticated Netcup session, materialized backport provider, resolved manifest, build or audit receipt.",
+      "unresolved_requirement": "Materialize provider, resolve/check dependency pins, compile/audit on Netcup only."
+    },
+    {
+      "id": "OBS_ATLAS_BACKPORT",
+      "blocked_edge": "ATLAS_4_36_SOURCE -> LEAN_4_33_ENDPOINTS",
+      "cause": "Earliest inspected Atlas source used 4.34.1; native 4.33 version not found.",
+      "unresolved_requirement": "Netcup compile and audit numerical provider slice with canonical names."
     }
   ],
   "provider_pin_file": "WORKFLOW_PROVIDER.json"
