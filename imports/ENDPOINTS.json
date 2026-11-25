@@ -1,6 +1,6 @@
 {
   "schema": "canonical-external-endpoint-imports-v1",
-  "status": "PREPARED_NOT_COMPILED",
+  "status": "MATERIALIZED_BACKPORT_SOURCE_NOT_COMPILED",
   "source_module": "RamanujanSupply",
   "groups": [
     {
@@ -44,14 +44,26 @@
           "kind": "proof source"
         }
       ],
-      "scope": "Numerical local-exponent framework; genuine family realization and Ramanujan conclusion not proved."
+      "scope": "Numerical local-exponent framework; genuine family realization and Ramanujan conclusion not proved.",
+      "migration": {
+        "status": "TRACKED_ISOLATED_PROVIDER_SOURCE",
+        "upstream_toolchain": "leanprover/lean4:v4.36.0",
+        "target_toolchain": "leanprover/lean4:v4.33.0",
+        "provider_package_path": "vendor/atlas-ramanujan-4.33",
+        "recipe": "migration/materialize_atlas.py",
+        "compiled": false,
+        "scope": "Unchanged numerical declaration bodies; finite-place and Selberg tail omitted; no genuine automorphic realization.",
+        "source_lock": "migration/SOURCE_LOCK.json",
+        "module_git_blob": "5d5f5aa38d67b8851f4883b5a879ad5d60b3f2b8",
+        "module_sha256": "dc6f5f7770bea0f9a531ce68a2acfd9e8a54971af1062be684d303aa9c50a265"
+      }
     },
     {
       "identity": "ID000002",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "source_path": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean",
-      "blob": "fad2a4b54fc0ddb657a572e87438db83fef6b9cd",
+      "blob": "624525b93fbcdda02dac7628a86e3a71eed86652",
       "module": "Mathlib.NumberTheory.DirichletCharacter.Bounds",
       "declarations": [
         {
@@ -63,14 +75,22 @@
           "kind": "proof source"
         }
       ],
-      "scope": "Unit values have norm 1; applies to genuine Dirichlet characters at units."
+      "scope": "Unit values have norm 1; applies to genuine Dirichlet characters at units.",
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "fad2a4b54fc0ddb657a572e87438db83fef6b9cd"
+      },
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      }
     },
     {
       "identity": "ID000003",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "source_path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
-      "blob": "e0d13faa5551cc25aea762d88ca8a0b2bd6979c5",
+      "blob": "4fa7722f332deb748b54c7b0bda553bb1b979ad0",
       "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
       "declarations": [
         {
@@ -82,14 +102,22 @@
           "kind": "proof source"
         }
       ],
-      "scope": "Injectivity in real exponent for positive base unequal to 1."
+      "scope": "Injectivity in real exponent for positive base unequal to 1.",
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "e0d13faa5551cc25aea762d88ca8a0b2bd6979c5"
+      },
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      }
     },
     {
       "identity": "ID000004",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "source_path": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
-      "blob": "b7f9c31d582181aeea53a378c1c361570ae12cb4",
+      "blob": "18d2f9c69192ed3415716487164744b36d4a4e9f",
       "module": "Mathlib.NumberTheory.DirichletCharacter.Orthogonality",
       "declarations": [
         {
@@ -101,14 +129,22 @@
           "kind": "proof source"
         }
       ],
-      "scope": "Finite character orthogonality and completeness cardinality; positive modulus and enough roots of unity."
+      "scope": "Finite character orthogonality and completeness cardinality; positive modulus and enough roots of unity.",
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "b7f9c31d582181aeea53a378c1c361570ae12cb4"
+      },
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      }
     },
     {
       "identity": "ID000005",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "source_path": "Mathlib/Analysis/Fourier/FiniteAbelian/Orthogonality.lean",
-      "blob": "2144b9ad7d4884cbc6073fd0c6491e833165d121",
+      "blob": "619b123068af91959127d951a3074884064b0a16",
       "module": "Mathlib.Analysis.Fourier.FiniteAbelian.Orthogonality",
       "declarations": [
         {
@@ -116,14 +152,22 @@
           "kind": "proof source"
         }
       ],
-      "scope": "Orthonormal characters for normalized inner product on finite additive abelian group."
+      "scope": "Orthonormal characters for normalized inner product on finite additive abelian group.",
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "2144b9ad7d4884cbc6073fd0c6491e833165d121"
+      },
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      }
     },
     {
       "identity": "ID000006",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "source_path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
-      "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b",
+      "blob": "3918dfeacbc483dc9304f9dc26e147e5568ee427",
       "module": "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality",
       "declarations": [
         {
@@ -139,8 +183,23 @@
           "kind": "definition"
         }
       ],
-      "scope": "Complete character basis, cardinality, duality; multiplicative units need explicit Additive transport."
+      "scope": "Complete character basis, cardinality, duality; multiplicative units need explicit Additive transport.",
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b"
+      },
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      }
     }
   ],
-  "closure_claim": "NONE"
+  "closure_claim": "NONE",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "interface_contract": {
+    "manifest": "migration/TYPE_CONTRACTS.json",
+    "status": "PREPARED_NOT_COMPILED",
+    "native_source_headers_matching": 10,
+    "atlas_retained_registered": 8
+  }
 }

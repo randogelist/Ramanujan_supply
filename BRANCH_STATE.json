@@ -21,9 +21,37 @@
     {
       "id": "OBS_NETCUP",
       "blocked_edge": "SOURCE_CANDIDATE -> NETCUP_WORK_PASS",
-      "cause": "No authenticated Netcup session, resolved downstream Lake manifest, or compile receipt has been established. Toolchain and direct dependency candidates pinned.",
-      "unresolved_requirement": "Resolve and verify downstream manifest against expected exact dependency pins on persistent Netcup; obtain source-matched compile and audit receipts."
+      "cause": "Spine source is prepared on the exact adapter revision. No matching authenticated Netcup work-pass for the Ramanujan root. Main imports are uncompiled.",
+      "unresolved_requirement": "Compile the pinned adapter root on Netcup with matching actual dependencies, type/axiom evidence; separately re-audit the new main import revision."
+    },
+    {
+      "id": "OBS_ATLAS_BACKPORT",
+      "blocked_edge": "ATLAS_4_36_SOURCE -> LEAN_4_33_ENDPOINTS",
+      "cause": "Earliest inspected Atlas source used 4.34.1; native 4.33 version not found.",
+      "unresolved_requirement": "Netcup compile and audit numerical provider slice with canonical names."
     }
   ],
-  "provider_pin_file": "WORKFLOW_PROVIDER.json"
+  "provider_pin_file": "WORKFLOW_PROVIDER.json",
+  "checkpoint": {
+    "id": "CP000001",
+    "label": "Spine compiled",
+    "status": "NOT_REACHED",
+    "file": "CHECKPOINT.json",
+    "root": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+    "root_module": "RamanujanSpine.Spine_0001.Root",
+    "root_source": {
+      "repository": "randogelist/Ramanujan_supply",
+      "branch": "adapter/backwards-migration",
+      "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+    }
+  },
+  "sync_main": {
+    "source": {
+      "repository": "randogelist/Ramanujan_supply",
+      "branch": "adapter/backwards-migration",
+      "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+    },
+    "prior_main": "832e8032b825cc777c590e8ac02adea71e81626f",
+    "status": "SELECTIVE_SOURCE_SYNC_REAUDIT_PENDING"
+  }
 }

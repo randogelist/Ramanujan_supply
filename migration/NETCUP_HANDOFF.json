@@ -1,0 +1,44 @@
+{
+  "schema": "ramanujan-netcup-handoff-v1",
+  "status": "REFERENCE_ONLY_NOT_SUBMITTED",
+  "transport": {
+    "name": "NETCUP_PERSISTENT_RELAY_V1",
+    "repository": "randogelist/RH-Spine",
+    "branch": "ops/netcup-gpt-endpoint",
+    "inspected_commit": "e0f2100ebd3fba754c4e416c234625c0d6333eec",
+    "gateway_source_blob": "8b4ed4d5dd01dc4f92933f341f42f76a2a8984f3",
+    "api_schema": "netcup-gpt-work-request-v1",
+    "operation": "LEAN_PROJECT_WORK_PASS",
+    "transport_invokes_lean": false,
+    "live_availability": "UNVERIFIED"
+  },
+  "source_repository": "randogelist/Ramanujan_supply",
+  "source_branch": "adapter/backwards-migration",
+  "source_mode": "EXACT_COMMIT",
+  "source_commit_policy": "Use exact adapter revision; main lacks the composed root and its audit.",
+  "expected_toolchain": "leanprover/lean4:v4.33.0",
+  "expected_mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "build_targets": [
+    "RamanujanSupply",
+    "RamanujanSpine"
+  ],
+  "audit_files": [
+    "audit/EndpointChecks.lean",
+    "audit/AtlasTypeContracts.lean",
+    "audit/MathlibTypeContracts.lean",
+    "audit/GL1CompatibilitySmoke.lean",
+    "audit/SpineRootAudit.lean"
+  ],
+  "run_mathlib_cache_get": true,
+  "timeout_seconds": 10800,
+  "evidence_limit": "Mutable Netcup work result only; no promotion until source, actual dependency revisions, types and transitive axioms are checked. No final pass or publication.",
+  "obstructions": [
+    "No live authenticated relay or work-pass receipt verified.",
+    "Inspected gateway unconditionally runs lake update and does not invoke the project's Python preflight before build; check actual manifest and dependency state separately. A service PASS alone cannot certify this migration."
+  ],
+  "authorization": "REFERENCE_ONLY; Sync Main does not authorize compiler submission.",
+  "checkpoint": "CP000001",
+  "root_declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+  "source_commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f",
+  "main_note": "Use the staging script from the pinned adapter checkout, not main."
+}

@@ -2,7 +2,7 @@
   "schema": "governed-evidence-v1",
   "project_id": "RAMANUJAN_SUPPLY_0001",
   "evidence_status": "NONE",
-  "source_candidates": 1,
+  "source_candidates": 3,
   "netcup_work_passes": 0,
   "trigger_ready": 0,
   "netcup_final_passes": 0,
@@ -21,8 +21,52 @@
   ],
   "lean_execution": "NONE",
   "root_closed": false,
-  "import_infrastructure": "PREPARED_NOT_COMPILED",
+  "import_infrastructure": "MATERIALIZED_BACKPORT_SOURCE_NOT_COMPILED",
   "notes": [
-    "One import-only source candidate, no new theorem proof candidates, no Netcup receipt. Project evidence status NONE; no promotion."
-  ]
+    "Prepared isolated provider source recipe and GL1 compatibility smoke candidate; no compilation or audit.",
+    "All ten Mathlib declaration names found in exact 4.33 source. No evidence promotion.",
+    "Pinned upstream source, license and NOTICE byte hashes matched; isolated provider materialized in Git; source lock prepared. This is static source preparation, not kernel evidence.",
+    "Compared all ten registered native Mathlib declaration headers across the exact 4.33 and 4.36 sources; headers match. Prepared anonymous type/definition contracts for 18 registered declarations; no Lean elaboration or kernel audit.",
+    "Recovered existing persistent Netcup relay source; staged-compatible root Lake configuration and static downstream manifest candidate prepared. All ten package pins checked against expected dependency data. No Lake resolution, relay submission, build or audit.",
+    "Prepared actual conditional numerical composition Spine_0001 with three exact adjacent source candidates and integrated root; no Lean build, audit or proof evidence. Open A0 hypothesis remains explicit.",
+    "Sync Main: select migration infrastructure and project registries only; unfinished bridge proof bodies remain on the exact adapter revision. No evidence promotion.",
+    "Historical RH-Spine transport probe and NSEB request are not Ramanujan evidence. Main re-audit and source-matched adapter root compilation are pending."
+  ],
+  "static_interface_comparison": {
+    "native_headers_compared": 10,
+    "native_headers_matching": 10,
+    "atlas_registered_source_bodies_retained": 8,
+    "elaborated_types_verified": 0,
+    "status": "STATIC_SOURCE_ONLY"
+  },
+  "netcup_handoff": {
+    "status": "PREPARED_NOT_SUBMITTED",
+    "manifest": "STATIC_CANDIDATE_NOT_LAKE_VALIDATED",
+    "package_pin_matches": 10,
+    "live_transport": "UNVERIFIED"
+  },
+  "spine_candidate": {
+    "spine": "Spine_0001",
+    "root": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+    "status": "SOURCE_CANDIDATE",
+    "compiled": false,
+    "source": {
+      "repository": "randogelist/Ramanujan_supply",
+      "branch": "adapter/backwards-migration",
+      "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+    },
+    "present_on_main": false
+  },
+  "main_sync": {
+    "source": {
+      "repository": "randogelist/Ramanujan_supply",
+      "branch": "adapter/backwards-migration",
+      "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+    },
+    "prior_main": "832e8032b825cc777c590e8ac02adea71e81626f",
+    "static_selection": "PREPARED",
+    "reaudit_status": "PENDING_NETCUP",
+    "lean_execution": "NONE"
+  },
+  "source_candidates_on_main": "Imported numerical provider and interface preparation; no new mathematical bridge source bodies."
 }

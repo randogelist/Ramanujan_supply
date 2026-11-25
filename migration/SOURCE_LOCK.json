@@ -1,0 +1,61 @@
+{
+  "schema": "source-backport-lock-v1",
+  "status": "STATIC_SOURCE_ONLY",
+  "provider_path": "vendor/atlas-ramanujan-4.33",
+  "upstream": {
+    "repository": "facebookresearch/atlas-lean",
+    "commit": "eff4ed5db9cb3ca7a44d17d258aa962f69ed69a1",
+    "source_path": "MathlibExt/NumberTheory/ModularForms/RamanujanExponent.lean",
+    "source_blob": "d9c167e66b88b4f8051e22b0df1db96d786222f5",
+    "license_blob": "010649b7a667d0a6ac6ae9ad56e45102a51a86dd",
+    "notice_blob": "ca1013332f0dc08b69faead4a878f4587954c024"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "retained_slice_sha256": "9cbfcab792337d08ebb121426d3d9c6ba8160d28fe72c6f5b7b1057c2fa081d3",
+  "files": [
+    {
+      "path": "MathlibExt/NumberTheory/ModularForms/RamanujanExponent.lean",
+      "sha256": "dc6f5f7770bea0f9a531ce68a2acfd9e8a54971af1062be684d303aa9c50a265",
+      "git_blob": "5d5f5aa38d67b8851f4883b5a879ad5d60b3f2b8",
+      "bytes": 9043
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "fc78801eadec58b04e0d5cabe735eb6808e23f47b0cb92b89b55792019b54131",
+      "git_blob": "010649b7a667d0a6ac6ae9ad56e45102a51a86dd",
+      "bytes": 11463
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "ace987ed28fc270721f8bdc55ee18d0b17626d4dd66cfa7dce1d66fcccc2f9b4",
+      "git_blob": "ca1013332f0dc08b69faead4a878f4587954c024",
+      "bytes": 23148
+    },
+    {
+      "path": "lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+      "git_blob": "025e59548e48cf71f2744154e2890beefe30a258",
+      "bytes": 25
+    },
+    {
+      "path": "lakefile.toml",
+      "sha256": "896cb7af1d7acca94891126c475e63bb8a7d226ce3ad074d06cb8fe283ac3db6",
+      "git_blob": "eac44bd0f9dd296136a392d49cadbfea7dd9d348",
+      "bytes": 239
+    },
+    {
+      "path": "MathlibExt.lean",
+      "sha256": "5752b798f64dc9c608230f2a59b7910551cec7d1781ee2107014f49cd68e5ee5",
+      "git_blob": "6a0ead5dd99fc728a41521ce9e0b58ad04a2447e",
+      "bytes": 76
+    },
+    {
+      "path": "MATERIALIZATION.json",
+      "sha256": "5179003c0d00bfa9e5e267fe78ee8f38ad567df57a30f6a35c80ea8311cd1379",
+      "git_blob": "5ffa77594e7a9760069a891dc52be9ba5db58852",
+      "bytes": 896
+    }
+  ],
+  "lean_execution": "NONE"
+}

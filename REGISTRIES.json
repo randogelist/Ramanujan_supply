@@ -7,10 +7,120 @@
       "goal": "Prove the unramified generalized Ramanujan–Petersson condition for the genuine automorphic family required by NSE-B, with the general unitary cuspidal GL_n over Q statement as a sufficient research target."
     }
   ],
-  "spines": [],
-  "nodes": [],
+  "spines": [
+    {
+      "id": "Spine_0001",
+      "branch": "adapter/backwards-migration",
+      "role": "CONDITIONAL_MIGRATION_INTEGRATION_CANDIDATE",
+      "status": "PREPARED",
+      "root": {
+        "module": "RamanujanSpine.Spine_0001.Root",
+        "declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+        "type": "∀ {ι : Type u} (F : LocalExponentFamily ι), CompatiblePowerLiftSupply F → GeneralizedRamanujanFor F ∧ ramanujanExponentOf F = 0",
+        "build_target": "RamanujanSpine",
+        "audit": "audit/SpineRootAudit.lean",
+        "explicit_hypotheses": [
+          "CompatiblePowerLiftSupply F"
+        ],
+        "netcup_verified": false,
+        "source": {
+          "repository": "randogelist/Ramanujan_supply",
+          "branch": "adapter/backwards-migration",
+          "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+        },
+        "present_on_main": false
+      },
+      "registry": "SPINE.json",
+      "sealed": false,
+      "source_revision": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      },
+      "proof_present_on_main": false
+    }
+  ],
+  "nodes": [
+    {
+      "id": "A0",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE",
+      "source_revision": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      }
+    },
+    {
+      "id": "A1",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE",
+      "source_revision": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      }
+    },
+    {
+      "id": "A2",
+      "spine": "Spine_0001",
+      "status": "IMPORTED_SOURCE_CANDIDATE",
+      "source_revision": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      }
+    },
+    {
+      "id": "A3",
+      "spine": "Spine_0001",
+      "status": "IMPORTED_SOURCE_CANDIDATE",
+      "source_revision": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      }
+    }
+  ],
   "endpoints": [],
-  "bridges": [],
+  "bridges": [
+    {
+      "id": "BR000101",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE",
+      "declaration": "RamanujanSpine.Spine_0001.POWER_LIFTS_IMP_EXPONENT_BOUNDS",
+      "source_revision": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      },
+      "proof_present_on_main": false
+    },
+    {
+      "id": "BR000102",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE",
+      "declaration": "RamanujanSpine.Spine_0001.EXPONENT_BOUNDS_IMP_RAMANUJAN",
+      "source_revision": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      },
+      "proof_present_on_main": false
+    },
+    {
+      "id": "BR000103",
+      "spine": "Spine_0001",
+      "status": "SOURCE_CANDIDATE",
+      "declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_IMP_ZERO_EXPONENT",
+      "source_revision": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      },
+      "proof_present_on_main": false
+    }
+  ],
   "identities": [
     {
       "id": "ID000001",
@@ -34,7 +144,7 @@
       "netcup_verified": false,
       "semantic_adapter": "OPEN",
       "scope": "Explicit numerical local-exponent families; not actual automorphic data or conjecture proof",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "MATERIALIZED_BACKPORT_SOURCE_NOT_COMPILED",
       "canonical_declarations": [
         {
           "name": "MathlibExt.NumberTheory.RamanujanExponent.LocalExponentFamily",
@@ -68,16 +178,28 @@
           "name": "MathlibExt.NumberTheory.RamanujanExponent.hecke_norm_le_two_mul_rpow_of_isSatakePair",
           "kind": "proof source"
         }
-      ]
+      ],
+      "migration": {
+        "status": "TRACKED_ISOLATED_PROVIDER_SOURCE",
+        "upstream_toolchain": "leanprover/lean4:v4.36.0",
+        "target_toolchain": "leanprover/lean4:v4.33.0",
+        "provider_package_path": "vendor/atlas-ramanujan-4.33",
+        "recipe": "migration/materialize_atlas.py",
+        "compiled": false,
+        "scope": "Unchanged numerical declaration bodies; finite-place and Selberg tail omitted; no genuine automorphic realization.",
+        "source_lock": "migration/SOURCE_LOCK.json",
+        "module_git_blob": "5d5f5aa38d67b8851f4883b5a879ad5d60b3f2b8",
+        "module_sha256": "dc6f5f7770bea0f9a531ce68a2acfd9e8a54971af1062be684d303aa9c50a265"
+      }
     },
     {
       "id": "ID000002",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean",
-      "blob": "fad2a4b54fc0ddb657a572e87438db83fef6b9cd",
+      "blob": "624525b93fbcdda02dac7628a86e3a71eed86652",
       "module": "Mathlib.NumberTheory.DirichletCharacter.Bounds",
       "canonical_declarations": [
         {
@@ -90,18 +212,26 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Unit values have norm 1; applies to genuine Dirichlet characters at units."
+      "scope": "Unit values have norm 1; applies to genuine Dirichlet characters at units.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "fad2a4b54fc0ddb657a572e87438db83fef6b9cd"
+      }
     },
     {
       "id": "ID000003",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/Analysis/SpecialFunctions/Pow/Real.lean",
-      "blob": "e0d13faa5551cc25aea762d88ca8a0b2bd6979c5",
+      "blob": "4fa7722f332deb748b54c7b0bda553bb1b979ad0",
       "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
       "canonical_declarations": [
         {
@@ -114,18 +244,26 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Injectivity in real exponent for positive base unequal to 1."
+      "scope": "Injectivity in real exponent for positive base unequal to 1.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "e0d13faa5551cc25aea762d88ca8a0b2bd6979c5"
+      }
     },
     {
       "id": "ID000004",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/NumberTheory/DirichletCharacter/Orthogonality.lean",
-      "blob": "b7f9c31d582181aeea53a378c1c361570ae12cb4",
+      "blob": "18d2f9c69192ed3415716487164744b36d4a4e9f",
       "module": "Mathlib.NumberTheory.DirichletCharacter.Orthogonality",
       "canonical_declarations": [
         {
@@ -138,18 +276,26 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Finite character orthogonality and completeness cardinality; positive modulus and enough roots of unity."
+      "scope": "Finite character orthogonality and completeness cardinality; positive modulus and enough roots of unity.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "b7f9c31d582181aeea53a378c1c361570ae12cb4"
+      }
     },
     {
       "id": "ID000005",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/Analysis/Fourier/FiniteAbelian/Orthogonality.lean",
-      "blob": "2144b9ad7d4884cbc6073fd0c6491e833165d121",
+      "blob": "619b123068af91959127d951a3074884064b0a16",
       "module": "Mathlib.Analysis.Fourier.FiniteAbelian.Orthogonality",
       "canonical_declarations": [
         {
@@ -158,18 +304,26 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Orthonormal characters for normalized inner product on finite additive abelian group."
+      "scope": "Orthonormal characters for normalized inner product on finite additive abelian group.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "2144b9ad7d4884cbc6073fd0c6491e833165d121"
+      }
     },
     {
       "id": "ID000006",
       "status": "PROPOSED",
       "kind": "EXTERNAL_REUSABLE_SOURCE",
       "repository": "leanprover-community/mathlib4",
-      "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
       "path": "Mathlib/Analysis/Fourier/FiniteAbelian/PontryaginDuality.lean",
-      "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b",
+      "blob": "3918dfeacbc483dc9304f9dc26e147e5568ee427",
       "module": "Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality",
       "canonical_declarations": [
         {
@@ -186,12 +340,45 @@
         }
       ],
       "evidence": "PINNED_SOURCE_INSPECTED_ONLY",
-      "import_status": "DEPENDENCY_IMPORT_PREPARED",
+      "import_status": "TARGET_SOURCE_INSPECTED_NOT_COMPILED",
       "netcup_verified": false,
-      "scope": "Complete character basis, cardinality, duality; multiplicative units need explicit Additive transport."
+      "scope": "Complete character basis, cardinality, duality; multiplicative units need explicit Additive transport.",
+      "migration": {
+        "status": "DECLARATION_NAMES_FOUND_IN_TARGET_SOURCE",
+        "compiled": false
+      },
+      "previous_source": {
+        "commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "blob": "8e008306bd906cf5861cd4cb0fff70f1adb1bc0b"
+      }
     }
   ],
-  "adapters": [],
+  "adapters": [
+    {
+      "id": "AD000001",
+      "name": "backwards-migration",
+      "branch": "adapter/backwards-migration",
+      "base": "832e8032b825cc777c590e8ac02adea71e81626f",
+      "role": "TOOLCHAIN_ENDPOINT_COMPATIBILITY",
+      "source_toolchain": "leanprover/lean4:v4.36.0",
+      "target_toolchain": "leanprover/lean4:v4.33.0",
+      "status": "PREPARED",
+      "exact_type_and_axiom_equivalence": "PENDING_NETCUP",
+      "mathematical_closure": false,
+      "source_lock": "migration/SOURCE_LOCK.json",
+      "source_header_comparison": "10_OF_10_MATHLIB_HEADERS_MATCH",
+      "type_contract_status": "PREPARED_NOT_COMPILED",
+      "type_contract_manifest": "migration/TYPE_CONTRACTS.json",
+      "work_request": "PREPARED_NOT_SUBMITTED",
+      "integration_candidate": "Spine_0001",
+      "source_revision": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      },
+      "sync_status": "DEPENDENCY_INFRASTRUCTURE_SYNCED_NOT_CERTIFIED"
+    }
+  ],
   "binary_artifacts": [],
   "trigger_events": [],
   "seals": [],
@@ -207,9 +394,43 @@
   "endpoint_imports": {
     "manifest": "imports/ENDPOINTS.json",
     "module": "RamanujanSupply",
-    "status": "PREPARED_NOT_COMPILED",
-    "toolchain": "leanprover/lean4:v4.36.0",
+    "status": "MATERIALIZED_BACKPORT_SOURCE_NOT_COMPILED",
+    "toolchain": "leanprover/lean4:v4.33.0",
     "expected_dependency_manifest": "imports/EXPECTED_DEPENDENCIES.json",
-    "downstream_lake_manifest": "PENDING_NETCUP_RESOLUTION"
+    "downstream_lake_manifest": "STATIC_CANDIDATE_NOT_LAKE_VALIDATED",
+    "provider_materialization": "TRACKED_SOURCE_NOT_COMPILED",
+    "source_lock": "migration/SOURCE_LOCK.json",
+    "interface_contract": {
+      "manifest": "migration/TYPE_CONTRACTS.json",
+      "status": "PREPARED_NOT_COMPILED",
+      "native_source_headers_matching": 10,
+      "atlas_retained_registered": 8
+    },
+    "netcup_handoff": "migration/NETCUP_HANDOFF.json",
+    "reaudit_status": "PENDING_NETCUP"
+  },
+  "checkpoints": [
+    {
+      "id": "CP000001",
+      "label": "Spine compiled",
+      "file": "CHECKPOINT.json",
+      "status": "NOT_REACHED",
+      "root": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+      "root_source": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      }
+    }
+  ],
+  "main_sync": {
+    "source": {
+      "repository": "randogelist/Ramanujan_supply",
+      "branch": "adapter/backwards-migration",
+      "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+    },
+    "prior_main": "832e8032b825cc777c590e8ac02adea71e81626f",
+    "scope": "Dependency infrastructure and registry snapshot only",
+    "reaudit_status": "PENDING_NETCUP"
   }
 }

@@ -3,12 +3,19 @@
   "project_id": "RAMANUJAN_SUPPLY_0001",
   "project_goal": "Prove the unramified generalized Ramanujan–Petersson condition for the genuine automorphic family required by NSE-B, with the general unitary cuspidal GL_n over Q statement as a sufficient research target.",
   "structural_phase": "SPINE_CONSTRUCTION",
-  "active_spine": null,
+  "active_spine": "Spine_0001",
   "status": "OPEN",
   "provider_pin": "WORKFLOW_PROVIDER.json",
   "notes": [
     "Initial goal interpreted from user's request; not a proof claim.",
     "General unramified GL_n/Q target sufficient; exact NSE family pending.",
-    "No active research branch authorized."
-  ]
+    "User requested adapter/backwards-migration for Lean 4.33 source compatibility; project goal unchanged.",
+    "Conditional Spine_0001 integration source prepared on migration adapter for user checkpoint CP000001; no goal change or evidence promotion.",
+    "Sync Main: select migration infrastructure and project registries only; unfinished bridge proof bodies remain on the exact adapter revision. No evidence promotion."
+  ],
+  "active_spine_source": {
+    "repository": "randogelist/Ramanujan_supply",
+    "branch": "adapter/backwards-migration",
+    "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+  }
 }

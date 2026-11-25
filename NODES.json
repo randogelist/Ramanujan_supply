@@ -1,5 +1,61 @@
 {
   "schema": "governed-nodes-v1",
   "project_id": "RAMANUJAN_SUPPLY_0001",
-  "nodes": []
+  "nodes": [
+    {
+      "id": "A0",
+      "spine": "Spine_0001",
+      "expression": "RamanujanSpine.Spine_0001.CompatiblePowerLiftSupply F",
+      "module": "RamanujanSpine.Spine_0001.Nodes",
+      "role": "EXPLICIT_UNRESOLVED_SUPPLY",
+      "status": "SOURCE_CANDIDATE",
+      "meaning": "Nonempty index family; for each i a fixed base N>1 and fixed normalized complex witness alpha with norm N^(F.exponent i), with arbitrarily large compatible power bounds.",
+      "source": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      },
+      "present_on_main": false
+    },
+    {
+      "id": "A1",
+      "spine": "Spine_0001",
+      "expression": "RamanujanSpine.Spine_0001.UnboundedExponentBounds F",
+      "module": "RamanujanSpine.Spine_0001.Nodes",
+      "status": "SOURCE_CANDIDATE",
+      "meaning": "For every i and natural k there exists m>=k with (m:real)*F.exponent i<=1/2.",
+      "source": {
+        "repository": "randogelist/Ramanujan_supply",
+        "branch": "adapter/backwards-migration",
+        "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+      },
+      "present_on_main": false
+    },
+    {
+      "id": "A2",
+      "spine": "Spine_0001",
+      "expression": "MathlibExt.NumberTheory.RamanujanExponent.GeneralizedRamanujanFor F",
+      "identity": "ID000001",
+      "status": "IMPORTED_SOURCE_CANDIDATE",
+      "meaning": "All supplied local exponents vanish.",
+      "source": {
+        "repository": "randogelist/Ramanujan_supply",
+        "location": "canonical numerical provider candidate on main"
+      },
+      "present_on_main": true
+    },
+    {
+      "id": "A3",
+      "spine": "Spine_0001",
+      "expression": "MathlibExt.NumberTheory.RamanujanExponent.ramanujanExponentOf F = 0",
+      "identity": "ID000001",
+      "status": "IMPORTED_SOURCE_CANDIDATE",
+      "meaning": "Supremum of the supplied nonnegative local exponents with adjoined zero is zero.",
+      "source": {
+        "repository": "randogelist/Ramanujan_supply",
+        "location": "canonical numerical provider candidate on main"
+      },
+      "present_on_main": true
+    }
+  ]
 }

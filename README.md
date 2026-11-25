@@ -1,49 +1,32 @@
 # Ramanujan Supply
 
-Governed downstream proof project for the arithmetic input to Navier–Stokes Fefferman B.
+Governed arithmetic proof program for NSE-B. Main holds dependency infrastructure, canonical registries and integrated project status, not active unfinished bridge proof bodies.
 
-## Formal current state
-
-| Field | Value |
+| Field | State |
 |---|---|
-| Project | RAMANUJAN_SUPPLY_0001 |
-| Branch | main |
 | Project goal | Prove the unramified generalized Ramanujan–Petersson condition for the genuine automorphic family required by NSE-B, with the general unitary cuspidal GL_n over Q statement as a sufficient research target. |
-| Workflow authority | randogelist/workflows-paradise v1.0.0 |
-| Exact provider commit | `911540d4d2909ed1a99291b609a07e242167a61a` |
+| Branch | main |
+| Provider | randogelist/workflows-paradise @ 911540d4d2909ed1a99291b609a07e242167a61a |
+| Toolchain | leanprover/lean4:v4.33.0 |
+| Mathlib | db584cd6d46c92f209a44c0f1c829460d327499d |
 | Structural phase | SPINE_CONSTRUCTION |
-| Active Spine | NONE |
-| Mode | B_TIER_PREPARATION |
-| Evidence | NONE (external source located; not project-verified) |
+| Spine_0001 | Conditional source candidate on [adapter/backwards-migration](https://github.com/randogelist/Ramanujan_supply/tree/d7c90f2401dcafb0f3a688c2a6b8cc342527558f) |
+| CP000001 | NOT_REACHED |
 | Netcup work/final passes | 0 / 0 |
 | Published binaries / frozen bridges / seals | 0 / 0 / 0 |
 
-## Mathematical scope
+## Sync Main
 
-At an unramified finite prime p, for a genuine cuspidal automorphic representation π of GL_n over Q with unitary central character, use unitary-normalized Satake parameters α_{π,j}(p). The general sufficient target is that every such parameter has absolute value 1. The NSE-specific target restricts this quantification to the genuine family actually required by the core adapter. Its identity, rank, and compatibility remain open. A restricted known case cannot replace the project target without a proved restriction. The abstract predicate must not be satisfied by arbitrarily assigning zero exponents or using an empty family.
+Selected 4.33 source infrastructure and registry metadata synchronized from exact adapter commit `d7c90f2401dcafb0f3a688c2a6b8cc342527558f`. Previous 4.36 reference remains at `832e8032b825cc777c590e8ac02adea71e81626f`. No full merge of unfinished proof payloads; see SYNC_MAIN.json.
 
-## Canonical external identity candidate
+The numerical Atlas provider is an isolated source backport, not a certified ABI replacement. The Lake manifest is a static candidate. All 18 registered declarations, 20 interface examples and 18 axiom checks await Netcup execution. The actual composed root, GL1 smoke and root audit remain on the adapter revision. Main's build target is RamanujanSupply; it does not build RamanujanSpine.
 
-Atlas-Lean provides a local-exponent numerical interface, not the full automorphic realization or a proof of generalized Ramanujan. The exact source and test references are in REGISTRIES.json. Preserve its canonical declaration names; do not copy or shadow endpoints. The project now pins Lean 4.36.0, Atlas and its exact Mathlib dependency. The import-only module `RamanujanSupply.lean`, `lakefile.toml`, and `imports/ENDPOINTS.json` are prepared. Six source identity groups cover the Ramanujan numerical interface, Dirichlet norm bounds, real-power injectivity, character orthogonality and finite abelian duality. The downstream Lake manifest, Netcup compilation and audit remain pending. No theorem is copied or shadowed.
+## Registered Spine
 
-## Architecture and next step
-
-The candidate research direction is the established Langlands symmetric-power reduction: unbounded compatible lifts with unitary cuspidal constituents and local bounds force the original local exponents to vanish. The existence of those lifts is an open obligation in general, not a proved input. Literature-backed specializations must be justified by a genuine family adapter.
-
-This main branch records architecture, registries and import-only dependency infrastructure, not active unfinished bridge proof payloads. No observer, spine, endpoint-recompiler, bridge, adapter, or seal branch has been authorized or created. The next step is a branch-authenticated observer route with exact node meanings and first blocked edge. No mathematical closure is claimed.
+A0 (compatible power-lift supply) → A1 (unbounded exponent bounds) → A2 (GeneralizedRamanujanFor) → A3 (zero Ramanujan exponent). Root: `RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS`. The genuine automorphic family and compatible power lifts remain explicit open obligations. The project goal is unchanged. A conditional root compilation on Netcup is required for CP000001, not merely an endpoint import.
 
 ## Workflow
 
-On Init, resolve branch, read WORKFLOW_PROVIDER.json, read the pinned provider README.md/GPT.txt/INDEX-WORTHY.txt, then local README.md/GPT.txt/INDEX-WORTHY.txt and recover all state. Only CHANGE changes an established project goal. No local or assistant-side Lean/Lake or kernel audit. Netcup alone compiles in a persistent pinned environment; GitHub Actions may only validate, authenticate receipts, verify hashes and publish unchanged packages. No CI workflow is installed or requested at this stage. Unknown evidence is not a pass.
+On Init resolve branch, read WORKFLOW_PROVIDER.json, then provider README.md, GPT.txt, INDEX-WORTHY.txt at its exact commit, then local control files and state. Only CHANGE changes the project goal. Local Lean/Lake/kernel audits and GitHub compilation are forbidden. Netcup only; GitHub may verify receipts and hashes and publish unchanged binaries. Sync is not evidence. Re-audit after integration is pending.
 
-## State surfaces
-
-PROJECT_STATE.json, BRANCH_STATE.json, NODES.json, BRIDGES.json, SPINE.json, REGISTRIES.json, EVIDENCE.json, INIT_REPORT.md, GPT.txt, INDEX-WORTHY.txt, AGENTS.md, WORKFLOW_PROVIDER.json.
-
-## Literature route references (not verified Lean inputs)
-
-- Blomer and Brumley, The role of the Ramanujan conjecture in analytic number theory, section 5: https://webusers.imj-prg.fr/~farrell.brumley/Research_files/BB-BAMS.pdf
-- Newton and Thorne, Symmetric power functoriality for Hilbert modular forms: https://annals.math.princeton.edu/2026/203-1/p04
-- Potential automorphy over CM fields, Annals of Mathematics 197 (2023), Theorem 1.0.2: https://math.uchicago.edu/~fcale/papers/Ramanujan.pdf
-
-These references are research leads, not kernel evidence or proofs for the unidentified NSE family.
+See PROJECT_STATE.json, BRANCH_STATE.json, SPINE.json, NODES.json, BRIDGES.json, REGISTRIES.json, EVIDENCE.json, CHECKPOINT.json, SYNC_MAIN.json and migration/README.md.

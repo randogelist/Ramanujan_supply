@@ -1,0 +1,139 @@
+{
+  "schema": "sync-main-record-v1",
+  "status": "SELECTIVE_SOURCE_SYNC_REAUDIT_PENDING",
+  "provider": {
+    "repository": "randogelist/workflows-paradise",
+    "commit": "911540d4d2909ed1a99291b609a07e242167a61a"
+  },
+  "source": {
+    "repository": "randogelist/Ramanujan_supply",
+    "branch": "adapter/backwards-migration",
+    "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+  },
+  "prior_main": "832e8032b825cc777c590e8ac02adea71e81626f",
+  "previous_4_36_reference": "832e8032b825cc777c590e8ac02adea71e81626f",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+  "copied_blobs": [
+    {
+      "path": ".gitignore",
+      "sha": "a20e2cd952ee28a3522d8403452e5ff0b32a3a30"
+    },
+    {
+      "path": "RamanujanSupply.lean",
+      "sha": "fc090fb39a914b0bbbf837efe09a1de6c49d3c73"
+    },
+    {
+      "path": "lean-toolchain",
+      "sha": "025e59548e48cf71f2744154e2890beefe30a258"
+    },
+    {
+      "path": "lake-manifest.json",
+      "sha": "2bf964bca6c554f73b90425c11be7ce28d955f54"
+    },
+    {
+      "path": "audit/EndpointChecks.lean",
+      "sha": "3cbf9e4edd77b9e149e6358eeb9f79b1f6907e41"
+    },
+    {
+      "path": "audit/AtlasTypeContracts.lean",
+      "sha": "915aefa3071fd28289006eb9584430f0b5fba4cb"
+    },
+    {
+      "path": "audit/MathlibTypeContracts.lean",
+      "sha": "17c8e0e9f68a31d5283275b563f760690993a5b5"
+    },
+    {
+      "path": "imports/ENDPOINTS.json",
+      "sha": "4315fbead2c3e11fe3188a38fc66d49528427262"
+    },
+    {
+      "path": "imports/EXPECTED_DEPENDENCIES.json",
+      "sha": "dd91fe81cb54267e12ce440270288621f0f259d1"
+    },
+    {
+      "path": "migration/BACKPORT.json",
+      "sha": "15f4100c4d4f12ed4834e25d3d84e32229153ba6"
+    },
+    {
+      "path": "migration/SOURCE_LOCK.json",
+      "sha": "514e83774af9b5ce5a3c49ae51c6e45685694d50"
+    },
+    {
+      "path": "migration/TYPE_CONTRACTS.json",
+      "sha": "0ac8e348530bac7b96a745b4e5388ce34e59f82c"
+    },
+    {
+      "path": "migration/check_dependencies.py",
+      "sha": "08ed8abf65cbf1e3f150ddebdcc59fdd8eb49e0c"
+    },
+    {
+      "path": "migration/materialize_atlas.py",
+      "sha": "27adc29b55dbfe3ae0f1776f9c089c89b43cc00b"
+    },
+    {
+      "path": "migration/verify_vendor.py",
+      "sha": "bed467ecf43e8c7c0f4c79665322e7c5918e5062"
+    },
+    {
+      "path": "vendor/atlas-ramanujan-4.33/LICENSE",
+      "sha": "010649b7a667d0a6ac6ae9ad56e45102a51a86dd"
+    },
+    {
+      "path": "vendor/atlas-ramanujan-4.33/MATERIALIZATION.json",
+      "sha": "5ffa77594e7a9760069a891dc52be9ba5db58852"
+    },
+    {
+      "path": "vendor/atlas-ramanujan-4.33/MathlibExt.lean",
+      "sha": "6a0ead5dd99fc728a41521ce9e0b58ad04a2447e"
+    },
+    {
+      "path": "vendor/atlas-ramanujan-4.33/MathlibExt/NumberTheory/ModularForms/RamanujanExponent.lean",
+      "sha": "5d5f5aa38d67b8851f4883b5a879ad5d60b3f2b8"
+    },
+    {
+      "path": "vendor/atlas-ramanujan-4.33/NOTICE",
+      "sha": "ca1013332f0dc08b69faead4a878f4587954c024"
+    },
+    {
+      "path": "vendor/atlas-ramanujan-4.33/lakefile.toml",
+      "sha": "eac44bd0f9dd296136a392d49cadbfea7dd9d348"
+    },
+    {
+      "path": "vendor/atlas-ramanujan-4.33/lean-toolchain",
+      "sha": "025e59548e48cf71f2744154e2890beefe30a258"
+    }
+  ],
+  "excluded_source_paths": [
+    "BRANCH_AUTHORIZATION.json",
+    "RamanujanSpine.lean",
+    "RamanujanSpine/Spine_0001/Nodes.lean",
+    "RamanujanSpine/Spine_0001/Edges.lean",
+    "RamanujanSpine/Spine_0001/Root.lean",
+    "audit/SpineRootAudit.lean",
+    "audit/GL1CompatibilitySmoke.lean",
+    "migration/prepare_work_request.py"
+  ],
+  "root": {
+    "declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
+    "source": {
+      "repository": "randogelist/Ramanujan_supply",
+      "branch": "adapter/backwards-migration",
+      "commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f"
+    },
+    "present_on_main": false
+  },
+  "checkpoint": {
+    "id": "CP000001",
+    "status": "NOT_REACHED"
+  },
+  "requires_reaudit": [
+    "Main 4.33 dependency resolution and actual dependency checkouts",
+    "Main RamanujanSupply import build, type contracts and endpoint axiom audit",
+    "Pinned adapter RamanujanSpine root build and exact source/type/axiom evidence"
+  ],
+  "no_evidence_promotion": true,
+  "no_goal_change": true,
+  "lean_execution": "NONE",
+  "ci_call": "NONE"
+}

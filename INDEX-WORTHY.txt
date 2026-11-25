@@ -19,15 +19,29 @@ RAMANUJAN SUPPLY INDEX
   related theorem: ramanujanExponentOf_eq_zero_iff
   status: PROPOSED_EXTERNAL_SOURCE_NOT_VERIFIED
 [IMPORT INFRASTRUCTURE]
-  status: PREPARED_NOT_COMPILED
+  status: MATERIALIZED_BACKPORT_SOURCE_NOT_COMPILED
   module: RamanujanSupply
-  toolchain: leanprover/lean4:v4.36.0
-  Mathlib commit: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+  toolchain: leanprover/lean4:v4.33.0
+  Mathlib commit: db584cd6d46c92f209a44c0f1c829460d327499d
   source groups: ID000001 through ID000006
   canonical declarations: imports/ENDPOINTS.json
   expected dependencies: imports/EXPECTED_DEPENDENCIES.json
-  downstream Lake manifest: PENDING_NETCUP_RESOLUTION
+  downstream Lake manifest: STATIC_CANDIDATE_NOT_LAKE_VALIDATED
+  10 dependency pins: static match
+  relay handoff: pinned adapter reference (NOT SUBMITTED)
+  relay live availability: UNVERIFIED
   audit: audit/EndpointChecks.lean (NOT EXECUTED)
+  static comparison: 10/10 native Mathlib declaration headers match
+  contracts: audit/AtlasTypeContracts.lean; audit/MathlibTypeContracts.lean (NOT EXECUTED)
+  contract manifest: migration/TYPE_CONTRACTS.json
+[MIGRATION]
+  base: 832e8032b825cc777c590e8ac02adea71e81626f
+  recipe: migration/materialize_atlas.py
+  smoke: adapter source only (NOT EXECUTED)
+  materialization: TRACKED_SOURCE_ONLY
+  source lock: migration/SOURCE_LOCK.json
+  static verifier: migration/verify_vendor.py
+  prior 4.36 main: 832e8032b825cc777c590e8ac02adea71e81626f
 [OPEN OBLIGATIONS]
   OBS_FAMILY: genuine NSE family and compatibility
   OBS_FUNCTORIALITY: unbounded compatible symmetric-power lifts or alternative local bounds
@@ -43,3 +57,27 @@ RAMANUJAN SUPPLY INDEX
   README.md, GPT.txt, WORKFLOW_PROVIDER.json, PROJECT_STATE.json, BRANCH_STATE.json
   NODES.json, BRIDGES.json, SPINE.json, REGISTRIES.json, EVIDENCE.json, INIT_REPORT.md, AGENTS.md
   no local Lean/Lake/kernel audit; no GitHub Lean compilation
+
+[USER-CHECKPOINT]
+  CP000001: Spine compiled
+  status: NOT_REACHED
+  root: RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS
+  evidence required: source-matched Netcup 4.33.0 composed root build
+  explicit hypotheses permitted; endpoint-only build insufficient
+  file: CHECKPOINT.json
+
+[SPINE_0001]
+  role: conditional migration integration candidate
+  nodes: A0 -> A1 -> A2 -> A3
+  bridges: BR000101, BR000102, BR000103 (SOURCE_CANDIDATE)
+  build: RamanujanSpine (pinned adapter only)
+  audit: audit/SpineRootAudit.lean (pinned adapter only)
+  open arithmetic input: CompatiblePowerLiftSupply F
+  compiled: FALSE
+
+[SYNC-MAIN]
+  source: d7c90f2401dcafb0f3a688c2a6b8cc342527558f
+  status: SELECTIVE_SOURCE_SYNC_REAUDIT_PENDING
+  main build: RamanujanSupply
+  unfinished bridge proofs: adapter only
+  evidence promotion: NONE

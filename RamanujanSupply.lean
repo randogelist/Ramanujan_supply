@@ -1,4 +1,4 @@
-/-!
+/-
 # Canonical upstream endpoint import surface
 
 Import-only module. All declarations remain owned by their canonical providers.
