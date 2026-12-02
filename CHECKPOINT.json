@@ -6,7 +6,8 @@
   "scope": "Ramanujan_supply",
   "toolchain": "leanprover/lean4:v4.33.0",
   "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
-  "execution_host": "AUTHORIZED_NETCUP_ONLY",
+  "execution_host": "WSL_LEANER_E_ONLY",
+  "current_ci_routing": "CI_ROUTING.json",
   "root_spine_id": "Spine_0001",
   "root_module": "RamanujanSpine.Spine_0001.Root",
   "root_declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
@@ -15,7 +16,7 @@
     "requires": [
       "Registered ordered spine nodes and explicit adjacent bridge signatures",
       "Exact integrated root module and declaration with recorded type and hypotheses",
-      "Successful Netcup build of that root and its imports using pinned toolchain and actual verified dependency revisions",
+      "Successful authorized build on E: of that root and its imports using pinned toolchain and actual verified dependency revisions",
       "Matching work-pass evidence for the exact compiled source commit and root target; no admitted proof placeholders or hidden unresolved premises"
     ],
     "does_not_require": [
@@ -33,7 +34,7 @@
     "Unmatched or unknown evidence"
   ],
   "blockers": [
-    "Composed root is prepared only; no authenticated source-matched Netcup work-pass evidence",
+    "Composed root is prepared only; no authenticated source-matched work-pass evidence",
     "Actual resolved dependency revisions and theorem-level type/axiom results are pending"
   ],
   "authorization": "Checkpoint remains an evidence-gated project milestone; this Sync Main is not a compiler invocation.",

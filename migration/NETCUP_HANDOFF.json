@@ -1,6 +1,6 @@
 {
   "schema": "ramanujan-netcup-handoff-v1",
-  "status": "REFERENCE_ONLY_NOT_SUBMITTED",
+  "status": "RETIRED_REFERENCE_ONLY",
   "transport": {
     "name": "NETCUP_PERSISTENT_RELAY_V1",
     "repository": "randogelist/RH-Spine",
@@ -10,7 +10,7 @@
     "api_schema": "netcup-gpt-work-request-v1",
     "operation": "LEAN_PROJECT_WORK_PASS",
     "transport_invokes_lean": false,
-    "live_availability": "UNVERIFIED"
+    "live_availability": "RETIRED"
   },
   "source_repository": "randogelist/Ramanujan_supply",
   "source_branch": "adapter/backwards-migration",
@@ -36,9 +36,9 @@
     "No live authenticated relay or work-pass receipt verified.",
     "Inspected gateway unconditionally runs lake update and does not invoke the project's Python preflight before build; check actual manifest and dependency state separately. A service PASS alone cannot certify this migration."
   ],
-  "authorization": "REFERENCE_ONLY; Sync Main does not authorize compiler submission.",
+  "authorization": "Netcup submission is disabled. See ../CI_ROUTING.json for current routing.",
   "checkpoint": "CP000001",
   "root_declaration": "RamanujanSpine.Spine_0001.RAMANUJAN_SUPPLY_OF_POWER_LIFTS",
   "source_commit": "d7c90f2401dcafb0f3a688c2a6b8cc342527558f",
-  "main_note": "Use the staging script from the pinned adapter checkout, not main."
+  "main_note": "The adapter commit identifies the historical source."
 }
